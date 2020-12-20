@@ -78,10 +78,10 @@ Commands try to follow the format `jcore.command.name` and `jcore.command.name.o
 [gmc]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmc---gamemode-creative
 [gma]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gma---gamemode-adventure
 [gmsp]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-spectator
-[clear]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[dispose]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[feed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[fly]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[give]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[heal]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[reload]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[clear]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#clear
+[dispose]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#dispose
+[feed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#feed
+[fly]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#fly
+[give]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#give
+[heal]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#heal
+[reload]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#reload

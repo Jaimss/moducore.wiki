@@ -4,6 +4,23 @@ See the [permissions page](https://github.com/Jaimss/jcore/wiki/JCore-Permission
 
 For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 
+- Gamemode
+  - [gma](#gma---gamemode-adventure)
+  - [gmc](#gmc---gamemode-creative)
+  - [gms](#gms---gamemode-survival)
+  - [gmsp](#gmsp---gamemode-spectator)
+- [clear](#clear)
+- [dispose](#dispose)
+- [feed](#feed)
+- [fly](#fly)
+- [give](#give)
+- [heal](#heal)
+- [help](#help)
+- [jcorereload](#jcorereload)
+
+
+---
+
 ##### `gma` - Gamemode Adventure
 - Aliases
   - `gamemodeadventure`
@@ -27,5 +44,72 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
   - `gamemodespectator`
 - Usage: `/gmsp [target]`
 - Description: Set yourself or a target player to spectator.
+
+---
+
+##### `clear`
+- Aliases
+  - `clearinventory`
+  - `ci`
+- Usage: `/clear [target]`
+- Description: Clear yourself or a target player's inventory.
+
+---
+
+##### `dispose`
+- Aliases
+  - `trash`
+  - `disposal`
+- Usage: `/dispose`
+- Description: Throw items away into a dispose inventory.
+
+---
+
+##### `feed`
+- Aliases
+  - None
+- Usage: `/feed [target]`
+- Description: Feed yourself or a target player.
+
+---
+
+##### `fly`
+- Aliases
+  - None
+- Usage: `/fly [target]`
+- Description: Enable/disable fly for yourself/another player.
+
+---
+
+##### `give`
+- Aliases
+  - `giveitem`
+  - `i`
+- Usage: `/give <item> [amount] [target]`
+- Description: Give yourself or a target player x amount of an item.
+
+---
+
+##### `heal`
+- Aliases
+  - None
+- Usage: `/heal [target]`
+- Description: Heal yourself or a target player.
+
+---
+
+##### `help`
+- Aliases
+  - None
+- Usage: `/help [filter]`
+- Description: Show a help menu.
+
+---
+
+##### `jcorereload`
+- Aliases
+  - None
+- Usage: `/jcorereload`
+- Description: Reload JCore.
 
 ---

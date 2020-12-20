@@ -1,0 +1,44 @@
+## How to Include JCore API
+Adding JCore into your project is incredibly easy using maven/gradle. For gradle instructions, click [here](#gradle). For maven, click [here](#maven).
+
+### Gradle
+First, you need to add the repository:
+```groovy
+repository {
+    //...
+    maven { url 'https://repo.jaims.dev/repository/maven-releases/' } // for releases
+    maven { url 'https://repo.jaims.dev/repository/maven-snapshots/' } // for versions ending in -SNAPSHOT
+}
+```
+And then you simply provide the JCore API dependency:
+```groovy
+dependencies {
+    //...
+    compileOnly "dev.jaims.jcore:api:{version}"
+}
+```
+
+### Maven
+First, you need to add the repository.
+```xml
+<!-- For releases -->
+<repository>
+  <id>jaims-releases</id>
+  <url>https://repo.jaims.dev/repository/maven-releases/</url>
+</repository>
+<!-- For Versions ending in -SNAPSHOT -->
+<repository>
+  <id>jaims-releases</id>
+  <url>https://repo.jaims.dev/repository/maven-snapshots/</url>
+</repository>
+```
+And then you need to add the JCore API dependency:
+```xml
+<dependency>
+    <groupId>dev.jaims.jcore</groupId>
+    <artifactId>api</artifactId>
+    <version>{version}</version>
+</dependency>
+```
+
+Now that you have the dependency added to your maven/gradle project, the next step is to [get started with the api]().

@@ -84,4 +84,4 @@ Commands try to follow the format `jcore.command.name` and `jcore.command.name.o
 [fly]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#fly
 [give]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#give
 [heal]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#heal
-[reload]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#reload
+[reload]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#jcorereload

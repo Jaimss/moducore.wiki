@@ -1,4 +1,8 @@
 ## JCore Permissions
+- Sections
+  - [Admin](#admin-permission)
+  - [Chat](#chat-permissions)
+  - [Command](#command-permissions)
 
 ### Admin Permission
 For all plugin permissions, you can give `jcore.admin`. *This is a dangerous permission to give!*
@@ -35,3 +39,6 @@ For all plugin permissions, you can give `jcore.admin`. *This is a dangerous per
 `jcore.chat.color.gray`      | Access to the default color gray.
 `jcore.chat.color.black`     | Access to the default color black.
 `jcore.chat.color.white`     | Access to the default color white.
+
+### Command Permissions
+Commands try to follow the format `jcore.command.name` and `jcore.command.name.others` to perform the command on a target player.

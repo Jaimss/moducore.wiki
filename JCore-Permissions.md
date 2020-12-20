@@ -1,4 +1,5 @@
 ## JCore Permissions
+Updated `v1.0.1-SNAPSHOT`.
 - Sections
   - [Admin](#admin-permission)
   - [Chat](#chat-permissions)
@@ -23,6 +24,7 @@ For all plugin permissions, you can give `jcore.admin`. *This is a dangerous per
 `jcore.chat.markdown.gradient`      | Access to gradient.
 `jcore.chat.markdown.rainbow`       | Access to rainbow.
 `jcore.chat.markdown.actions`       | Access to use actions. This is a dangerous permission to grant, because it can be used to run commands for other players in chat.
+`jcore.chat.color.*`         | Access to all default colors.
 `jcore.chat.color.purple`    | Access to the default color purple.
 `jcore.chat.color.magenta`   | Access to the default color magenta.
 `jcore.chat.color.pink`      | Access to the default color pink.
@@ -42,3 +44,44 @@ For all plugin permissions, you can give `jcore.admin`. *This is a dangerous per
 
 ### Command Permissions
 Commands try to follow the format `jcore.command.name` and `jcore.command.name.others` to perform the command on a target player.
+- `jcore.command.*`: All Commands
+  - `jcore.command.runwithsigns`: Run commands using signs (see [`sign_commands.yml`][scm.yml])
+  - `jcore.command.gamemode.*`: Access to all gamemode commands
+    - [`jcore.commands.gamemode.survival`][gms]
+    - [`jcore.commands.gamemode.survival.others`][gms]
+    - [`jcore.commands.gamemode.creative`][gmc]
+    - [`jcore.commands.gamemode.creative.others`][gmc]
+    - [`jcore.commands.gamemode.adventure`][gma]
+    - [`jcore.commands.gamemode.adventure.others`][gma]
+    - [`jcore.commands.gamemode.spectator`][gmsp]
+    - [`jcore.commands.gamemode.spectator.others`][gmsp]
+  - [`jcore.command.clear.*`][clear]: Access to all clear commands
+    - [`jcore.command.clear`][clear]: `/clear`
+    - [`jcore.command.clear.others`][clear]: `/clear [target]`
+  - [`jcore.command.dispose`][dispose]: `/dispose`
+  - [`jcore.command.feed.*`][feed]: All feed commands
+    - [`jcore.command.feed`][feed]: `/feed`
+    - [`jcore.command.feed.others`][feed]: `/feed`
+  - [`jcore.command.fly.*`][fly]: All fly commands
+    - [`jcore.command.fly`][fly]: `/fly`
+    - [`jcore.command.fly.others`][fly]: `/fly [target]`
+  - [`jcore.command.give.*`][give]: All give commands
+    - [`jcore.command.give`][give]: `/give`
+    - [`jcore.command.give.others`][give]: `/give [target]`
+  - [`jcore.command.heal.*`][heal]: All heal commands
+    - [`jcore.command.heal`][heal]: `/heal`
+    - [`jcore.command.heal.others`][heal]: `/heal [target]`
+  - [`jcore.command.reload`][reload]: Reload all configs.
+
+[scm.yml]: https://github.com/Jaimss/jcore/wiki/Sign-Commands-File/
+[gms]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[gmc]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[gma]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[gmsp]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[clear]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[dispose]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[feed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[fly]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[give]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[heal]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[reload]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/

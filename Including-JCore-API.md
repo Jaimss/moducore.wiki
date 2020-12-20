@@ -40,5 +40,3 @@ And then you need to add the JCore API dependency:
     <version>{version}</version>
 </dependency>
 ```
-
-Now that you have the dependency added to your maven/gradle project, the next step is to [get started with the api]().

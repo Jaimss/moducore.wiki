@@ -10,13 +10,13 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 - Usage: `/gma [target]`
 - Description: Set yourself or a target player to adventure.
 
-##### `gma` - Gamemode Adventure
+##### `gmc` - Gamemode Creative
 - Aliases
   - `gamemodecreative`
 - Usage: `/gmc [target]`
 - Description: Set yourself or a target player to creative.
 
-##### `gma` - Gamemode Adventure
+##### `gms` - Gamemode Survival
 - Aliases
   - `gamemodesurvival`
 - Usage: `/gms [target]`

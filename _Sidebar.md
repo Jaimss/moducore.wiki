@@ -7,6 +7,7 @@
   - **[Commands](https://github.com/Jaimss/jcore/wiki/JCore-Commands)**
   - **[Permissions](https://github.com/Jaimss/jcore/wiki/JCore-Permissions)**
   - **[Placeholders](https://github.com/Jaimss/jcore/wiki/Placeholders)**
+  - **[Markdown Chat](https://github.com/Jaimss/jcore/wiki/Markdown-Chat)**
   - **Plugin Files**
     - **[`config.yml`](https://github.com/Jaimss/jcore/wiki/Configuration-File)**
     - **[`lang.yml`](https://github.com/Jaimss/jcore/wiki/Language-File)**

@@ -1,3 +1,4 @@
+Page Updated `v1.0.1-SNAPSHOT`.
 ## JCore Developer API
 This is the documentation for getting started with the JCore Developer API. It is currently in its early stages, but will become very useful in the future. 
 

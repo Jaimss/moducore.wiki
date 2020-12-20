@@ -5,6 +5,7 @@ The API is laid out as follows:
 - API
   - Manager
     - `method()`
+
 In practice, this would look something like this:
 - `JCoreAPI`
   - `PlayerManager`

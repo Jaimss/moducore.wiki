@@ -12,3 +12,4 @@
     - **[`lang.yml`](https://github.com/Jaimss/jcore/wiki/Language-File)**
     - **[`modules.yml`](https://github.com/Jaimss/jcore/wiki/Modules-File)**
     - **[`placeholders.yml`](https://github.com/Jaimss/jcore/wiki/Placeholders-File)**
+    - **[`sign_commands.yml`](https://github.com/Jaimss/jcore/wiki/Sign-Commands-File)**

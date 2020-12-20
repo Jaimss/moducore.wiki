@@ -1,3 +1,4 @@
+Page Updated `v1.0.1-SNAPSHOT`.
 ## Installing JCore
 Installing JCore is very easy. 
 

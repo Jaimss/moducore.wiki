@@ -3,6 +3,7 @@
   - **[Including JCore API](https://github.com/Jaimss/jcore/wiki/Including-JCore-API)**
   - **[Getting Started](https://github.com/Jaimss/jcore/wiki/Getting-Started-with-the-API)**
 - **JCore Plugin**
+  - **[Installation](https://github.com/Jaimss/jcore/wiki/Installing-JCore)**
   - **[Commands](https://github.com/Jaimss/jcore/wiki/JCore-Commands)**
   - **[Permissions](https://github.com/Jaimss/jcore/wiki/JCore-Permissions)**
   - **[Placeholders](https://github.com/Jaimss/jcore/wiki/Placeholders)**

@@ -1,5 +1,5 @@
+Page Updated `v1.0.1-SNAPSHOT`.
 ## JCore Permissions
-Updated `v1.0.1-SNAPSHOT`.
 - Sections
   - [Admin](#admin-permission)
   - [Chat](#chat-permissions)

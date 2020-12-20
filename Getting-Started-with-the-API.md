@@ -1,3 +1,4 @@
+Page Updated `v1.0.1-SNAPSHOT`.
 ## Getting started with JCore API
 The API is really easy to learn, so I am first going to explain the general layout of everything.
 

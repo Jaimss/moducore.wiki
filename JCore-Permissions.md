@@ -74,10 +74,10 @@ Commands try to follow the format `jcore.command.name` and `jcore.command.name.o
   - [`jcore.command.reload`][reload]: Reload all configs.
 
 [scm.yml]: https://github.com/Jaimss/jcore/wiki/Sign-Commands-File/
-[gms]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[gmc]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[gma]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
-[gmsp]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
+[gms]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-survival
+[gmc]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-creative
+[gma]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-adventure
+[gmsp]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-spectator
 [clear]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
 [dispose]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/
 [feed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands/

@@ -5,7 +5,9 @@
 - **JCore Plugin**
   - **[Commands](https://github.com/Jaimss/jcore/wiki/JCore-Commands)**
   - **[Permissions](https://github.com/Jaimss/jcore/wiki/JCore-Permissions)**
+  - **[Placeholders](https://github.com/Jaimss/jcore/wiki/Placeholders)**
   - **Plugin Files**
     - **[`config.yml`](https://github.com/Jaimss/jcore/wiki/Configuration-File)**
     - **[`lang.yml`](https://github.com/Jaimss/jcore/wiki/Language-File)**
     - **[`modules.yml`](https://github.com/Jaimss/jcore/wiki/Modules-File)**
+    - **[`placeholders.yml`](https://github.com/Jaimss/jcore/wiki/Placeholders-File)**

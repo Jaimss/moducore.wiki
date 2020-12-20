@@ -38,5 +38,6 @@ And then you need to add the JCore API dependency:
     <groupId>dev.jaims.jcore</groupId>
     <artifactId>api</artifactId>
     <version>{version}</version>
+    <scope>provided</scope>
 </dependency>
 ```

@@ -3,7 +3,7 @@
 ## How to Include JCore API
 Adding JCore into your project is incredibly easy using maven/gradle. For gradle instructions, click [here](#gradle). For maven, click [here](#maven).
  
-**IMPORTANT:** Replace `{version}` below with the latest version, found at the top of the page. If you are using a snapshot, use the version labeled snapshot.
+**IMPORTANT:** Replace `{version}` below with the latest version, found at the top of the page. If you are using a snapshot, use the version labeled snapshot. If the two versions are the same, use the stable version along with the releases repository.
 
 ### Gradle
 First, you need to add the repository:

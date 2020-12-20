@@ -1,5 +1,6 @@
 [![Stable Release](https://img.shields.io/github/v/release/jaimss/jcore?color=brightgreen&label=stable)](https://github.com/Jaimss/jcore/releases) 
 [![Latest Release](https://img.shields.io/github/v/release/jaimss/jcore?color=ffaa00&include_prereleases&label=snapshot)](https://github.com/Jaimss/jcore/releases)
+
 Page Updated `v1.0.1-SNAPSHOT`.
 ## How to Include JCore API
 Adding JCore into your project is incredibly easy using maven/gradle. For gradle instructions, click [here](#gradle). For maven, click [here](#maven).

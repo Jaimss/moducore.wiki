@@ -3,9 +3,9 @@
   - **[Including JCore API](https://github.com/Jaimss/jcore/wiki/Including-JCore-API)**
   - **[Getting Started](https://github.com/Jaimss/jcore/wiki/Getting-Started-with-the-API)**
 - **JCore Plugin**
-  - **[Commands]()**
-  - **[Permissions]()**
+  - **[Commands](https://github.com/Jaimss/jcore/wiki/JCore-Commands)**
+  - **[Permissions](https://github.com/Jaimss/jcore/wiki/JCore-Permissions)**
   - **Plugin Files**
-    - **[`config.yml`]()**
-    - **[`lang.yml`]()**
-    - **[`modules.yml`]()**
+    - **[`config.yml`](https://github.com/Jaimss/jcore/wiki/Configuration-File)**
+    - **[`lang.yml`](https://github.com/Jaimss/jcore/wiki/Language-File)**
+    - **[`modules.yml`](https://github.com/Jaimss/jcore/wiki/Modules-File)**

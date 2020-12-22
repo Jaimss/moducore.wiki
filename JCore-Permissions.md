@@ -55,6 +55,12 @@ Commands try to follow the format `jcore.command.name` and `jcore.command.name.o
     - [`jcore.commands.gamemode.adventure.others`][gma]
     - [`jcore.commands.gamemode.spectator`][gmsp]
     - [`jcore.commands.gamemode.spectator.others`][gmsp]
+  - `jcore.command.repair.*`: Run all repair commands
+    - [`jcore.command.repair`][repair]: Repair your own hand
+    - [`jcore.command.repair.others`][repair]: Repair another players hand.
+  - `jcore.command.repairall.*`: Run all repairall commands
+    - [`jcore.command.repairall`][repairall]: Repair your whole inventory.
+    - [`jcore.command.repairall.others`][repairall]: Repair another players whole inventory.
   - [`jcore.command.clear.*`][clear]: Access to all clear commands
     - [`jcore.command.clear`][clear]: `/clear`
     - [`jcore.command.clear.others`][clear]: `/clear [target]`
@@ -78,6 +84,8 @@ Commands try to follow the format `jcore.command.name` and `jcore.command.name.o
 [gmc]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmc---gamemode-creative
 [gma]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gma---gamemode-adventure
 [gmsp]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-spectator
+[repair]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#repair
+[repairall]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#repairall
 [clear]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#clear
 [dispose]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#dispose
 [feed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#feed

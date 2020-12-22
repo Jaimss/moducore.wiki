@@ -1,4 +1,4 @@
-Page Updated `v1.0.1-SNAPSHOT`
+Page Updated `v1.0.2-SNAPSHOT`
 ## JCore Commands
 See the [permissions page](https://github.com/Jaimss/jcore/wiki/JCore-Permissions) for more detailed permissions, but commands generally follow the format `jcore.command.name` or `jcore.command.name.others` to perform the command on other players.
 
@@ -9,6 +9,9 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
   - [gmc](#gmc---gamemode-creative)
   - [gms](#gms---gamemode-survival)
   - [gmsp](#gmsp---gamemode-spectator)
+- Repair
+  - [repair](#repair)
+  - [repairall](#repairall)
 - [clear](#clear)
 - [dispose](#dispose)
 - [feed](#feed)
@@ -44,6 +47,20 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
   - `gamemodespectator`
 - Usage: `/gmsp [target]`
 - Description: Set yourself or a target player to spectator.
+
+---
+
+##### `repair`
+- Aliases
+  - None
+- Usage: `/repair [target]`
+- Description: Repair the item in your hand or a target players.
+
+##### `repairall`
+- Aliases
+  - None
+- Usage: `/repairall [target]`
+- Description: Repair all the items in your inventory or a target players.
 
 ---
 

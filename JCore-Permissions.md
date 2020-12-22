@@ -1,4 +1,4 @@
-Page Updated `v1.0.1-SNAPSHOT`.
+Page Updated `v1.0.2-SNAPSHOT`.
 ## JCore Permissions
 - Sections
   - [Admin](#admin-permission)

@@ -1,4 +1,4 @@
-Page Updated `v1.0.1-SNAPSHOT`.
+Page Updated `v1.0.2-SNAPSHOT`.
 ## Placeholders
 JCore provides some placeholders to you through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
@@ -9,3 +9,4 @@ JCore provides some placeholders to you through [PlaceholderAPI](https://www.spi
 Placeholder | Description
 --- | ---
 `%jcore_displayname%` | The player's displayname.
+`%jcore_online_since%` | How long the player has been online.

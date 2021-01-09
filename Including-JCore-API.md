@@ -1,19 +1,18 @@
 [![Stable Release](https://img.shields.io/github/v/release/jaimss/jcore?color=brightgreen&label=stable)](https://github.com/Jaimss/jcore/releases) 
 [![Latest Release](https://img.shields.io/github/v/release/jaimss/jcore?color=ffaa00&include_prereleases&label=snapshot)](https://github.com/Jaimss/jcore/releases)
 
-Page Updated `v1.0.1-SNAPSHOT`.
+Page Updated `v1.0.2-SNAPSHOT`.
 ## How to Include JCore API
 Adding JCore into your project is incredibly easy using maven/gradle. For gradle instructions, click [here](#gradle). For maven, click [here](#maven).
  
 **IMPORTANT:** Replace `{version}` below with the latest version, found at the top of the page. If you are using a snapshot, use the version labeled snapshot. If the two versions are the same, use the stable version along with the releases repository.
 
 ### Gradle
-First, you need to add the repository:
+First, you need to add the repository. The public repository pulls both snapshots and releases.
 ```groovy
 repository {
     //...
-    maven { url 'https://repo.jaims.dev/repository/maven-releases/' } // for releases
-    maven { url 'https://repo.jaims.dev/repository/maven-snapshots/' } // for versions ending in -SNAPSHOT
+    maven { url 'https://repo.jaims.dev/repository/maven-public/' }
 }
 ```
 And then you simply provide the JCore API dependency:
@@ -25,17 +24,11 @@ dependencies {
 ```
 
 ### Maven
-First, you need to add the repository.
+First, you need to add the repository. The public repository will pull both snapshots and releases.
 ```xml
-<!-- For releases -->
 <repository>
   <id>jaims-releases</id>
-  <url>https://repo.jaims.dev/repository/maven-releases/</url>
-</repository>
-<!-- For Versions ending in -SNAPSHOT -->
-<repository>
-  <id>jaims-releases</id>
-  <url>https://repo.jaims.dev/repository/maven-snapshots/</url>
+  <url>https://repo.jaims.dev/repository/maven-public/</url>
 </repository>
 ```
 And then you need to add the JCore API dependency:

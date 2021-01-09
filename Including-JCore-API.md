@@ -27,7 +27,7 @@ dependencies {
 First, you need to add the repository. The public repository will pull both snapshots and releases.
 ```xml
 <repository>
-  <id>jaims-releases</id>
+  <id>jaims-public</id>
   <url>https://repo.jaims.dev/repository/maven-public/</url>
 </repository>
 ```

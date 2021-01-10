@@ -12,9 +12,16 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
   - [gmc](#gmc---gamemode-creative)
   - [gms](#gms---gamemode-survival)
   - [gmsp](#gmsp---gamemode-spectator)
+- Nickname
+  - [nickname](#nickname)
+  - [unnick](#unnick)
 - Repair
   - [repair](#repair)
   - [repairall](#repairall)
+- Speed
+  - [flyspeed](#flyspeed)
+  - [speed](#speed)
+  - [walkspeed](#walkspeed)
 - [clear](#clear)
 - [dispose](#dispose)
 - [feed](#feed)
@@ -53,6 +60,20 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 
 ---
 
+##### `nickname`
+- Aliases
+  - nick
+- Usage: `/nick <name> [target]`
+- Description: Set a nickname for yourself or another player.
+
+##### `unnick [target]`
+- Aliases
+  - None
+- Usage: `/unnick [target]`
+- Description: Remove your nickname or another players.
+
+---
+
 ##### `repair`
 - Aliases
   - None
@@ -64,6 +85,26 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
   - None
 - Usage: `/repairall [target]`
 - Description: Repair all the items in your inventory or a target players.
+
+---
+
+##### `flyspeed`
+- Aliases
+  - None
+- Usage: `/flyspeed <speed> [target]`
+- Description: Set your flight speed or another players. Amount is 1-10.
+
+##### `speed`
+- Aliases
+  - None
+- Usage: `/speed <speed> [target]`
+- Description: Set your speed. Will change fly if you are flying, walk if you are walking.
+
+##### `walkspeed`
+- Aliases
+  - None
+- Usage: `/walkspeed <speed> [target]`
+- Description: Set your walk speed or another players. Amount is 1-10.
 
 ---
 

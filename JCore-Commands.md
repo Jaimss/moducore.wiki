@@ -66,7 +66,7 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 - Usage: `/nick <name> [target]`
 - Description: Set a nickname for yourself or another player.
 
-##### `unnick [target]`
+##### `unnick`
 - Aliases
   - None
 - Usage: `/unnick [target]`

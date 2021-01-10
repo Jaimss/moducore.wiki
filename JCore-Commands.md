@@ -1,6 +1,9 @@
-Page Updated `v1.0.2-SNAPSHOT`
+Page Updated `v1.0.3`
 ## JCore Commands
 See the [permissions page](https://github.com/Jaimss/jcore/wiki/JCore-Permissions) for more detailed permissions, but commands generally follow the format `jcore.command.name` or `jcore.command.name.others` to perform the command on other players.
+
+### Silent Commands
+You can add `-s` to any commands usage in order to send the messages silently. 
 
 For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 

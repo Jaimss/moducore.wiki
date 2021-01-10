@@ -1,4 +1,4 @@
-Page Updated `v1.0.2-SNAPSHOT`.
+Page Updated `v1.0.3`.
 ## JCore Permissions
 - Sections
   - [Admin](#admin-permission)
@@ -45,22 +45,36 @@ For all plugin permissions, you can give `jcore.admin`. *This is a dangerous per
 ### Command Permissions
 Commands try to follow the format `jcore.command.name` and `jcore.command.name.others` to perform the command on a target player.
 - `jcore.command.*`: All Commands
+  - `jcore.command.silent`: Run [silent commands](https://github.com/Jaimss/jcore/wiki/JCore-Commands#silent-commands) with the `-s` extension.
   - `jcore.command.runwithsigns`: Run commands using signs (see [`sign_commands.yml`][scm.yml])
   - `jcore.command.gamemode.*`: Access to all gamemode commands
-    - [`jcore.commands.gamemode.survival`][gms]
-    - [`jcore.commands.gamemode.survival.others`][gms]
-    - [`jcore.commands.gamemode.creative`][gmc]
-    - [`jcore.commands.gamemode.creative.others`][gmc]
-    - [`jcore.commands.gamemode.adventure`][gma]
-    - [`jcore.commands.gamemode.adventure.others`][gma]
-    - [`jcore.commands.gamemode.spectator`][gmsp]
-    - [`jcore.commands.gamemode.spectator.others`][gmsp]
+    - [`jcore.command.gamemode.survival`][gms]
+    - [`jcore.command.gamemode.survival.others`][gms]
+    - [`jcore.command.gamemode.creative`][gmc]
+    - [`jcore.command.gamemode.creative.others`][gmc]
+    - [`jcore.command.gamemode.adventure`][gma]
+    - [`jcore.command.gamemode.adventure.others`][gma]
+    - [`jcore.command.gamemode.spectator`][gmsp]
+    - [`jcore.command.gamemode.spectator.others`][gmsp]
+  - `jcore.command.nickname.*` Run all nickname commands
+    - [`jcore.command.nickname`][nickname]
+    - [`jcore.command.nickname.others`][nickname]
+  - `jcore.command.unnick.*` Run all nickname commands
+    - [`jcore.command.unnick`][unnick]
+    - [`jcore.command.unnick.others`][unnick]
   - `jcore.command.repair.*`: Run all repair commands
     - [`jcore.command.repair`][repair]: Repair your own hand
     - [`jcore.command.repair.others`][repair]: Repair another players hand.
   - `jcore.command.repairall.*`: Run all repairall commands
     - [`jcore.command.repairall`][repairall]: Repair your whole inventory.
     - [`jcore.command.repairall.others`][repairall]: Repair another players whole inventory.
+  - [`jcore.command.speed.*`][speed]
+    - [`jcore.command.flyspeed.*`][flyspeed]
+      - [`jcore.command.flyspeed`][flyspeed]
+      - [`jcore.command.flyspeed.others`][flyspeed]
+    - [`jcore.command.walkspeed.*`][walkspeed]
+      - [`jcore.command.walkspeed`][walkspeed]
+      - [`jcore.command.walkspeed.others`][walkspeed]
   - [`jcore.command.clear.*`][clear]: Access to all clear commands
     - [`jcore.command.clear`][clear]: `/clear`
     - [`jcore.command.clear.others`][clear]: `/clear [target]`
@@ -84,8 +98,13 @@ Commands try to follow the format `jcore.command.name` and `jcore.command.name.o
 [gmc]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmc---gamemode-creative
 [gma]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gma---gamemode-adventure
 [gmsp]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#gmsp---gamemode-spectator
+[nickname]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#nickname
+[unnick]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#unnick
 [repair]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#repair
 [repairall]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#repairall
+[speed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#speed
+[flyspeed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#flyspeed
+[walkspeed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#walkspeed
 [clear]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#clear
 [dispose]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#dispose
 [feed]: https://github.com/Jaimss/jcore/wiki/JCore-Commands#feed

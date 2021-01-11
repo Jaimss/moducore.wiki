@@ -15,7 +15,7 @@ repository {
     maven { url 'https://repo.jaims.dev/repository/maven-public/' }
 }
 ```
-And then you simply provide the JCore API dependency:
+And then you simply provide the ModuCore API dependency:
 ```groovy
 dependencies {
     //...

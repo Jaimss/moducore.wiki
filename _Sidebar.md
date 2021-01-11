@@ -4,8 +4,8 @@
   - **[Getting Started](https://github.com/Jaimss/moducore/wiki/Getting-Started-with-the-API)**
 - **ModuCore Plugin**
   - **[Installation](https://github.com/Jaimss/moducore/wiki/Installing-ModuCore)**
-  - **[Commands](https://github.com/Jaimss/moducore/wiki/JCore-Commands)**
-  - **[Permissions](https://github.com/Jaimss/moducore/wiki/JCore-Permissions)**
+  - **[Commands](https://github.com/Jaimss/moducore/wiki/ModuCore-Commands)**
+  - **[Permissions](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions)**
   - **[Placeholders](https://github.com/Jaimss/moducore/wiki/Placeholders)**
   - **[Markdown Chat](https://github.com/Jaimss/moducore/wiki/Markdown-Chat)**
   - **Plugin Files**

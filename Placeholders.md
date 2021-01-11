@@ -1,6 +1,6 @@
 Page Updated `v0.0.1`.
 ## Placeholders
-JCore provides some placeholders to you through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+ModuCore provides some placeholders to you through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 ### Important:
 **Do NOT get this confused with the custom `placeholders.yml` file. These are placeholders provided by ModuCore automatically.**

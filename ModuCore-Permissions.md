@@ -1,4 +1,4 @@
-Page Updated `v1.0.3`.
+Page Updated `v0.0.1`.
 ## ModuCore Permissions
 - Sections
   - [Admin](#admin-permission)
@@ -43,9 +43,9 @@ For all plugin permissions, you can give `moducore.admin`. *This is a dangerous 
 `moducore.chat.color.white`     | Access to the default color white.
 
 ### Command Permissions
-Commands try to follow the format `moducore.command.name` and `jcore.command.name.others` to perform the command on a target player.
+Commands try to follow the format `moducore.command.name` and `moducore.command.name.others` to perform the command on a target player.
 - `moducore.command.*`: All Commands
-  - `moducore.command.silent`: Run [silent commands](https://github.com/Jaimss/jcore/wiki/ModuCore-Commands#silent-commands) with the `-s` extension.
+  - `moducore.command.silent`: Run [silent commands](https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#silent-commands) with the `-s` extension.
   - `moducore.command.runwithsigns`: Run commands using signs (see [`sign_commands.yml`][scm.yml])
   - `moducore.command.gamemode.*`: Access to all gamemode commands
     - [`moducore.command.gamemode.survival`][gms]
@@ -111,4 +111,4 @@ Commands try to follow the format `moducore.command.name` and `jcore.command.nam
 [fly]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#fly
 [give]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#give
 [heal]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#heal
-[reload]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#jcorereload
+[reload]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#moducorereload

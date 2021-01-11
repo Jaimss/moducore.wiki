@@ -1,6 +1,6 @@
-Page Updated `v1.0.1-SNAPSHOT`
+Page Updated `v0.0.1`
 ## `modules.yml` - Modules File
-The modules is one of the best things about JCore. You can enable/disable each part of the plugin by setting the following to `true` or `false`.
+The modules is one of the best things about ModuCore. You can enable/disable each part of the plugin by setting the following to `true` or `false`.
 - [`commands`](#commands)
 - `chat`
   - [`chat.ping`](#chatping)
@@ -36,7 +36,7 @@ command:
 chat:
   ping: true
 ```
-If this is true, a player will be able to be pinged (see the [activator](https://github.com/Jaimss/jcore/wiki/Configuration-File#chatpingactivator) and [format](https://github.com/Jaimss/jcore/wiki/Configuration-File#chatpingformat)).
+If this is true, a player will be able to be pinged (see the [activator](https://github.com/Jaimss/moducore/wiki/Configuration-File#chatpingactivator) and [format](https://github.com/Jaimss/jcore/wiki/Configuration-File#chatpingformat)).
 
 ##### `chat.format`
 ```yml
@@ -69,7 +69,7 @@ Set to false if you want another plugin to handle the quit message.
 ```yml
 placeholders: true
 ```
-Set to false if you don't want custom placeholders to work from the [`placeholders.yml`](https://github.com/Jaimss/jcore/wiki/Placeholders-File)
+Set to false if you don't want custom placeholders to work from the [`placeholders.yml`](https://github.com/Jaimss/moducore/wiki/Placeholders-File)
 
 ---
 
@@ -77,7 +77,7 @@ Set to false if you don't want custom placeholders to work from the [`placeholde
 ```yml
 sign_commands: true
 ```
-Set to false if you don't want sign commands to work from the [`sign_commands.yml`](https://github.com/Jaimss/jcore/wiki/Sign-Commands-File) file.
+Set to false if you don't want sign commands to work from the [`sign_commands.yml`](https://github.com/Jaimss/moducore/wiki/Sign-Commands-File) file.
 
 ---
 

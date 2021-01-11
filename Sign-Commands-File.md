@@ -1,3 +1,4 @@
+Page Updated `v0.0.1`
 ## `sign_commands.yml` - Sign Commands File
 You can use the sign commands file to create custom sign commands. See the default below for information.
 
@@ -22,5 +23,5 @@ player_commands:
 # These are commands which will be ran by the console. PlaceholderAPI placeholders work for getting the name of the player who clicked the sign.
 # Players will get the effects of the sign as long as the have permission to run sign commands.
 console_commands:
-  Heal: "heal %jcore_displayname%"
+  Heal: "heal %moducore_displayname%"
 ```

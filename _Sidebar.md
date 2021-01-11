@@ -1,16 +1,16 @@
-- **[JCore Wiki](https://github.com/Jaimss/jcore/wiki)**
-- **[Developer API](https://github.com/Jaimss/jcore/wiki/Developer-API)**
-  - **[Including JCore API](https://github.com/Jaimss/jcore/wiki/Including-JCore-API)**
-  - **[Getting Started](https://github.com/Jaimss/jcore/wiki/Getting-Started-with-the-API)**
-- **JCore Plugin**
-  - **[Installation](https://github.com/Jaimss/jcore/wiki/Installing-JCore)**
-  - **[Commands](https://github.com/Jaimss/jcore/wiki/JCore-Commands)**
-  - **[Permissions](https://github.com/Jaimss/jcore/wiki/JCore-Permissions)**
-  - **[Placeholders](https://github.com/Jaimss/jcore/wiki/Placeholders)**
-  - **[Markdown Chat](https://github.com/Jaimss/jcore/wiki/Markdown-Chat)**
+- **[ModuCore Wiki](https://github.com/Jaimss/moducore/wiki)**
+- **[Developer API](https://github.com/Jaimss/moducore/wiki/Developer-API)**
+  - **[Including ModuCore API](https://github.com/Jaimss/moducore/wiki/Including-ModuCore-API)**
+  - **[Getting Started](https://github.com/Jaimss/moducore/wiki/Getting-Started-with-the-API)**
+- **ModuCore Plugin**
+  - **[Installation](https://github.com/Jaimss/moducore/wiki/Installing-ModuCore)**
+  - **[Commands](https://github.com/Jaimss/moducore/wiki/JCore-Commands)**
+  - **[Permissions](https://github.com/Jaimss/moducore/wiki/JCore-Permissions)**
+  - **[Placeholders](https://github.com/Jaimss/moducore/wiki/Placeholders)**
+  - **[Markdown Chat](https://github.com/Jaimss/moducore/wiki/Markdown-Chat)**
   - **Plugin Files**
-    - **[`config.yml`](https://github.com/Jaimss/jcore/wiki/Configuration-File)**
-    - **[`lang.yml`](https://github.com/Jaimss/jcore/wiki/Language-File)**
-    - **[`modules.yml`](https://github.com/Jaimss/jcore/wiki/Modules-File)**
-    - **[`placeholders.yml`](https://github.com/Jaimss/jcore/wiki/Placeholders-File)**
-    - **[`sign_commands.yml`](https://github.com/Jaimss/jcore/wiki/Sign-Commands-File)**
+    - **[`config.yml`](https://github.com/Jaimss/moducore/wiki/Configuration-File)**
+    - **[`lang.yml`](https://github.com/Jaimss/moducore/wiki/Language-File)**
+    - **[`modules.yml`](https://github.com/Jaimss/moducore/wiki/Modules-File)**
+    - **[`placeholders.yml`](https://github.com/Jaimss/moducore/wiki/Placeholders-File)**
+    - **[`sign_commands.yml`](https://github.com/Jaimss/moducore/wiki/Sign-Commands-File)**

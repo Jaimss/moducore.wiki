@@ -1,12 +1,12 @@
-Page Updated `v1.0.2-SNAPSHOT`.
+Page Updated `v0.0.1`.
 ## Placeholders
 JCore provides some placeholders to you through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 
 ### Important:
-**Do NOT get this confused with the custom `placeholders.yml` file. These are placeholders provided by JCore automatically.**
+**Do NOT get this confused with the custom `placeholders.yml` file. These are placeholders provided by ModuCore automatically.**
 
 ### Provided Placeholders
 Placeholder | Description
 --- | ---
-`%jcore_displayname%` | The player's displayname.
-`%jcore_online_since%` | How long the player has been online.
+`%moducore_displayname%` | The player's displayname.
+`%moducore_online_since%` | How long the player has been online.

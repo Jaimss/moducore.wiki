@@ -39,7 +39,6 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
 #### The Static Singleton
-Now that you know how the API is laid out, you need to get an instance of the API. You can do this with `ModuCoreAPI#instance`, which will return an instance of the API. In Java, you will need to do `ModuCoreAPI.Companion.getInstance();`
-
+Now that you know how the API is laid out, you need to get an instance of the API. You can do this with `ModuCoreAPI#getInstance()`.
 ## Next Steps
 From here, you are all set to start using the API. The next place you should go is the documentation found at [docs.jaims.dev](https://docs.jaims.dev/p/moducore). If you have any questions, please join the discord below!

@@ -19,6 +19,11 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
   - [eco](#eco)
   - [pay](#pay)
 - [Holograms](#holograms)
+- Home
+  - [delhome](#delhome)
+  - [home](#home)
+  - [homes](#homes)
+  - [sethome](#sethome)
 - Gamemode
   - [gma](#gma---gamemode-adventure)
   - [gmc](#gmc---gamemode-creative)
@@ -30,10 +35,23 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
 - Repair
   - [repair](#repair)
   - [repairall](#repairall)
+- Spawn
+  - [spawn](#spawn)
+  - [setspawn](#setspawn)
 - Speed
   - [flyspeed](#flyspeed)
   - [speed](#speed)
   - [walkspeed](#walkspeed)
+- Teleport
+  - [randomteleport](#randomteleport)
+  - [teleport](#teleport)
+  - [teleporthere](#teleporthere)
+  - [teleportplayertoplayer](#teleportplayertoplayer)
+  - [teleportposition](#teleportposition)
+- Warp
+  - [deletewarp](#delwarp)
+  - [setwarp](#setwarp)
+  - [warp](#warp)
 - [clear](#clear)
 - [dispose](#dispose)
 - [feed](#feed)
@@ -109,6 +127,32 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `delhome`
+- Aliases
+  - None
+- Usage: `/delhome <name> [target]
+- Description: Delete your home or another players.
+
+##### `home`
+- Aliases
+  - None
+- Usage: `/home [name] [target]`
+- Description: Teleport to a home or another players home. If you choose another player, the name argument is required.
+
+##### `homes`
+- Aliases
+  - None
+- Usage: `/homes [target]`
+- Description: Check your homes or another players.
+
+##### `sethome`
+- Aliases
+  - None
+- Usage: `/sethome [name]`
+- Description: Set a home with a specific name.
+
+---
+
 ##### `nickname`
 - Aliases
   - nick
@@ -137,6 +181,20 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `spawn`
+- Aliases
+  - None
+- Usage: `/spawn [target]`
+- Description: Send yourself to spawn or another player.
+
+##### `setspawn`
+- Aliases
+  - None
+- Usage: `/setspawn`
+- Description: Set spawn to your current location.
+
+---
+
 ##### `flyspeed`
 - Aliases
   - None
@@ -154,6 +212,58 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
   - None
 - Usage: `/walkspeed <speed> [target]`
 - Description: Set your walk speed or another players. Amount is 1-10.
+
+---
+
+##### `randomteleport`
+- Aliases
+  - rtp
+- Usage: `/randomteleport [target]`
+- Description: Teleport yourself or a target randomly.
+
+##### `teleport`
+- Aliases
+  - tp
+- Usage: `/teleport <target>`
+- Description: Teleport to a target player
+
+##### `teleporthere`
+- Aliases
+  - tphere
+- Usage: `/teleporthere <target>`
+- Description: Teleport someone to you.
+
+##### `teleportplayertoplayer`
+- Aliases
+  - tp2p
+- Usage: `/teleportplayer2player <player> <target>`
+- Description: Teleport player to the target.
+
+##### `teleportposition`
+- Aliases
+  - tppos
+- Usage: `/teleportposition <x> <y> <z> [world]`
+- Description: Teleport to a position in a world.
+
+---
+
+##### `delwarp`
+- Aliases
+  - deletewarp
+- Usage: `/delwarp <name>`
+- Description: Delete a warp
+
+##### `setwarp`
+- Aliases
+  - None
+- Usage: `/setwarp <name>`
+- Description: Set a warp
+
+##### `warp`
+- Aliases
+  - None
+- Usage: `/warp <name> [target]`
+- Description: Warp yourself or another player to a warp.
 
 ---
 

@@ -59,6 +59,12 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
 - [give](#give)
 - [heal](#heal)
 - [help](#help)
+- [moducoredump](#moducoredump)
+- [ping](#ping)
+- [sudo](#sudo)
+- [tps](#tps)
+- [time](#time)
+- [weather](#weather)
 - [moducorereload](#moducorereload)
 
 ---
@@ -326,6 +332,22 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `moducoredump`
+- Aliases
+  - None
+- Usage: `/moducoredump [--no-player-data] [--with-comments]`
+- Description: Dump information about the server to a pastebin. You may be asked to do this if you ask for help. The two flags above can be used to hide player data & add the comments to the files.
+
+---
+
+##### `ping`
+- Aliases
+  - None
+- Usage: `/ping [target]`
+- Description: Check your ping or another players.
+
+---
+
 ##### `moducorereload`
 - Aliases
   - None
@@ -333,3 +355,33 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 - Description: Reload ModuCore.
 
 ---
+
+##### `sudo`
+- Aliases
+  - None
+- Usage: `/sudo <target> <command>`
+- Description: Make a player run a command
+
+---
+
+##### `tps`
+- Aliases
+  - None
+- Usage: `/tps`
+- Description: Check the servers TPS 
+
+---
+
+##### `time`
+- Aliases
+  - None
+- Usage: `/time <morning|day|afternoon|sunset|night|midnight|<number>>`
+- Description: Set the server time. Provide a preset or a number.
+
+---
+
+##### `weather`
+- Aliases
+  - None
+- Usage: `/weather <day|sun|storm|rain>`
+- Description: Set the weather.

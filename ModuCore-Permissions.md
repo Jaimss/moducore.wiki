@@ -9,6 +9,7 @@ Page Updated `v0.0.1`.
 For all plugin permissions, you can give `moducore.admin`. *This is a dangerous permission to give!*
 
 ### Chat Permissions
+Default colors refer to the `/chatcolor` command that is coming soon.
 **Permission**                      | **Description**
 ---                                 | ---
 `moducore.chat.*`                      | Gives all of the following chat permissions
@@ -44,71 +45,71 @@ For all plugin permissions, you can give `moducore.admin`. *This is a dangerous 
 
 ### Command Permissions
 Commands try to follow the format `moducore.command.name` and `moducore.command.name.others` to perform the command on a target player.
-- `moducore.command.*`: All Commands
-  - `moducore.command.silent`: Run [silent commands](https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#silent-commands) with the `-s` extension.
-  - `moducore.command.runwithsigns`: Run commands using signs (see [`sign_commands.yml`][scm.yml])
-  - `moducore.command.gamemode.*`: Access to all gamemode commands
-    - [`moducore.command.gamemode.survival`][gms]
-    - [`moducore.command.gamemode.survival.others`][gms]
-    - [`moducore.command.gamemode.creative`][gmc]
-    - [`moducore.command.gamemode.creative.others`][gmc]
-    - [`moducore.command.gamemode.adventure`][gma]
-    - [`moducore.command.gamemode.adventure.others`][gma]
-    - [`moducore.command.gamemode.spectator`][gmsp]
-    - [`moducore.command.gamemode.spectator.others`][gmsp]
-  - `moducore.command.nickname.*` Run all nickname commands
-    - [`moducore.command.nickname`][nickname]
-    - [`moducore.command.nickname.others`][nickname]
-  - `moducore.command.unnick.*` Run all nickname commands
-    - [`moducore.command.unnick`][unnick]
-    - [`moducore.command.unnick.others`][unnick]
-  - `moducore.command.repair.*`: Run all repair commands
-    - [`moducore.command.repair`][repair]: Repair your own hand
-    - [`moducore.command.repair.others`][repair]: Repair another players hand.
-  - `moducore.command.repairall.*`: Run all repairall commands
-    - [`moducore.command.repairall`][repairall]: Repair your whole inventory.
-    - [`moducore.command.repairall.others`][repairall]: Repair another players whole inventory.
-  - [`moducore.command.speed.*`][speed]
-    - [`moducore.command.flyspeed.*`][flyspeed]
-      - [`moducore.command.flyspeed`][flyspeed]
-      - [`moducore.command.flyspeed.others`][flyspeed]
-    - [`moducore.command.walkspeed.*`][walkspeed]
-      - [`moducore.command.walkspeed`][walkspeed]
-      - [`moducore.command.walkspeed.others`][walkspeed]
-  - [`moducore.command.clear.*`][clear]: Access to all clear commands
-    - [`moducore.command.clear`][clear]: `/clear`
-    - [`moducore.command.clear.others`][clear]: `/clear [target]`
-  - [`moducore.command.dispose`][dispose]: `/dispose`
-  - [`moducore.command.feed.*`][feed]: All feed commands
-    - [`moducore.command.feed`][feed]: `/feed`
-    - [`moducore.command.feed.others`][feed]: `/feed`
-  - [`moducore.command.fly.*`][fly]: All fly commands
-    - [`moducore.command.fly`][fly]: `/fly`
-    - [`moducore.command.fly.others`][fly]: `/fly [target]`
-  - [`moducore.command.give.*`][give]: All give commands
-    - [`moducore.command.give`][give]: `/give`
-    - [`moducore.command.give.others`][give]: `/give [target]`
-  - [`moducore.command.heal.*`][heal]: All heal commands
-    - [`moducore.command.heal`][heal]: `/heal`
-    - [`moducore.command.heal.others`][heal]: `/heal [target]`
-  - [`moducore.command.reload`][reload]: Reload all configs.
-
-[scm.yml]: https://github.com/Jaimss/moducore/wiki/Sign-Commands-File/
-[gms]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#gms---gamemode-survival
-[gmc]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#gmc---gamemode-creative
-[gma]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#gma---gamemode-adventure
-[gmsp]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#gmsp---gamemode-spectator
-[nickname]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#nickname
-[unnick]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#unnick
-[repair]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#repair
-[repairall]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#repairall
-[speed]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#speed
-[flyspeed]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#flyspeed
-[walkspeed]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#walkspeed
-[clear]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#clear
-[dispose]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#dispose
-[feed]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#feed
-[fly]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#fly
-[give]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#give
-[heal]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#heal
-[reload]: https://github.com/Jaimss/moducore/wiki/ModuCore-Commands#moducorereload
+* `moducore.command.silent`
+* `moducore.command.runwithsigns`
+* `moducore.command.cooldown.bypass`
+* `moducore.command.balance`
+* `moducore.command.balance.others`
+* `moducore.command.economy`
+* `moducore.command.pay`
+* `moducore.command.gamemode.survival`
+* `moducore.command.gamemode.creative`
+* `moducore.command.gamemode.adventure`
+* `moducore.command.gamemode.spectator`
+* `moducore.command.gamemode.survival.others`
+* `moducore.command.gamemode.creative.others`
+* `moducore.command.gamemode.adventure.others`
+* `moducore.command.gamemode.spectator.others`
+* `moducore.command.nickname`
+* `moducore.command.nickname.others`
+* `moducore.command.unnick`
+* `moducore.command.unnick.others`
+* `moducore.command.repair`
+* `moducore.command.repair.others`
+* `moducore.command.repairall`
+* `moducore.command.rapairall.others`
+* `moducore.command.setspawn`
+* `moducore.command.spawn`
+* `moducore.command.spawn_others`
+* `moducore.command.flyspeed`
+* `moducore.command.flyspeed.others`
+* `moducore.command.walkspeed`
+* `moducore.command.walkspeed.others`
+* `moducore.command.teleport`
+* `moducore.command.teleport_player_to_player`
+* `moducore.command.teleport_here`
+* `moducore.command.teleport_pos`
+* `moducore.command.random_teleport`
+* `moducore.command.random_teleport.others`
+* `moducore.warp.<name>`
+  * `<name` is the name of the warp
+* `moducore.command.setwarp`
+* `moducore.command.delwarp`
+* `moducore.command.warp`
+* `mdoucore.command.warp_others`
+* `moducore.command.clear`
+* `moducore.command.clear.others`
+* `moducore.command.dispose`
+* `moducore.command.feed`
+* `moducore.command.feed.others`
+* `moducore.command.fly`
+* `moducore.command.fly.others`
+* `moducore.command.give`
+* `moducore.command.give.others`
+* `moducore.command.heal`
+* `moducore.command.heal.others`
+* `moducore.command.hologram`
+* `moducore.command.sethome.<amount>`
+  * `<amount>` is the amount of homes, up to 100.
+* `moducore.command.homes`
+* `moducore.command.homes.others`
+* `moducore.command.home`
+* `moducore.command.home.others`
+* `moducore.command.delhome`
+* `moducore.command.delhome.others`
+* `moducore.command.ping`
+* `moducore.command.ping.others`
+* `moducore.command.dump`
+* `moducore.command.reload`
+* `moducore.command.time`
+* `moducore.command.weather`

@@ -1,104 +1,56 @@
 Page Updated `v0.0.1`
 ## `modules.yml` - Modules File
 The modules is one of the best things about ModuCore. You can enable/disable each part of the plugin by setting the following to `true` or `false`.
-- [`commands`](#commands)
-- `chat`
-  - [`chat.ping`](#chatping)
-  - [`chat.format`](#chatformat)
-- `join`
-  - [`message`](#joinmessage)
-- `quit`
-  - [`message`](#quitmessage)
-- [`placeholders`](#placeholders)
-- [`sign_commands`](#sign_commands)
 
----
-
-##### Commands Section
-Set each to `true`/`false` to enable/disable the plugin from registering the command.
+### Default
 ```yml
 command:
-  # Below are a list of modules for each command. If one is set to false, the command will not be registered.
+  # Set to false to disable all of the /gm commands
   gamemode: true
+  # Set to false to disable the home related commands.
+  homes: true
+  # Set to false to disable the /nick and /unnick commands
+  nickname: true
+  # set to false to disable the /repair and /repairall command
+  repair: true
+  # Set to false to disable all speed commands, /flyspeed, /speed, /walkspeed
+  speed: true
+  # Set this to false if you want to disable all commands relating to /teleport
+  teleport: true
+  # This is very similar to the other teleport commands, it has just been set separately since there are often whole
+  # plugins made for randomly teleporting, you may want to only disable this teleport command.
+  random_teleport: true
+  # Set to false to disable the /clearinventory command
   clear_inventory: true
+  # Set to false to disable the /dispose command
   dispose: true
+  # Set to false to disable the /feed command
   feed: true
+  # Set to false to disable the /fly command
   fly: true
+  # Set to false to disable the /give command
   give: true
+  # Set to false to disable the /heal command
   heal: true
-  help: true
-```
-
----
-
-##### `chat.ping`
-```yml
-chat:
+  # Set to false to disable /ping
   ping: true
-```
-If this is true, a player will be able to be pinged (see the [activator](https://github.com/Jaimss/moducore/wiki/Configuration-File#chatpingactivator) and [format](https://github.com/Jaimss/jcore/wiki/Configuration-File#chatpingformat)).
-
-##### `chat.format`
-```yml
-chat:
-    format: true
-```
-Set this to false if you want to use another plugin to handle your chat. Some alternatives that I know of are `TruimphChat` and `DeluxeChat` if you are interested in a chat plugin with more features.
-
----
-
-##### `join.message`
-```yml
-join:
-   message: true
-```
-Set to false if you want another plugin to handle the join message.
-
----
-
-##### `quit.message`
-```yml
-quit:
-    message: true
-```
-Set to false if you want another plugin to handle the quit message.
-
----
-
-##### `placeholders`
-```yml
-placeholders: true
-```
-Set to false if you don't want custom placeholders to work from the [`placeholders.yml`](https://github.com/Jaimss/moducore/wiki/Placeholders-File)
-
----
-
-##### `sign_commands`
-```yml
-sign_commands: true
-```
-Set to false if you don't want sign commands to work from the [`sign_commands.yml`](https://github.com/Jaimss/moducore/wiki/Sign-Commands-File) file.
-
----
-
-#### Default
-```yml
-command:
-  # Below are a list of modules for each command. If one is set to false, the command will not be registered.
-  gamemode: true
-  clear_inventory: true
-  dispose: true
-  feed: true
-  fly: true
-  give: true
-  heal: true
+  # Set to false to disable the /help command. Can be useful if you want a custom help menu or something.
   help: true
-chat:
-  # Below is different chat functions. If set to false, they will not be active.
-  # Chat format is whether or not markdown will be used and if the format from the lang file will be used.
-  format: true
-  # The chat ping is whether players names will change color and they will be pinged when the activator is sent in chat.
-  ping: true
+  # Set to false to disable /tps
+  tps: true
+  # set to false to disable /time
+  time: true
+  # set to false to disable /weather
+  weather: true
+# Setting this to false will disable all warps on the server.
+warps: true
+# This goes closely with the commands. It will disable the /spawn and /setspawn command as well as teleporing players to spawn
+# when they join the server.
+spawn: true
+# Set to false if you would like your own plugin to handle the chat.
+# If you want support for the features like markdown chat, I suggest you checkout TriumphChat
+# A plugin by the author of the library I used for markdown chat.
+chat: true
 join:
   # Set to false if you want another plugin to handle the login message. You can customize the format in the lang file.
   message: true
@@ -109,4 +61,11 @@ quit:
 placeholders: true
 # Should sign commands from the `sign_commands.yml` file work.
 sign_commands: true
+# Set this to false if you want to disable ModuCore reigstering the economy. You can use this to allow another plugin
+# to handle the storage and backend of the economy.
+economy: true
+# Set this to false to disable all the discord bot features.
+discordbot: false
+# set this to false to disable holograms. the api will still work properly
+holograms: true
 ```

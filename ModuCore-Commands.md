@@ -3,10 +3,22 @@ Page Updated `v0.0.1`
 See the [permissions page](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions) for more detailed permissions, but commands generally follow the format `moducore.command.name` or `moducore.command.name.others` to perform the command on other players.
 
 ### Silent Commands
-You can add `-s` to any commands usage in order to send the messages silently. 
+You can add `-s` to any commands usage in order to send the messages silently. This requires the silent permission.
 
+### Usage
 For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 
+### Bypass Cooldown
+You can add `-bc` or `--bypass-cooldown` to any command that has some sort of cooldown and it will bypass it. This requires the bypass cooldown permission.
+
+### `mc` Prefix
+All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` will work.
+
+- Economy
+  - [balance](#balance)
+  - [eco](#eco)
+  - [pay](#pay)
+- [Holograms](#holograms)
 - Gamemode
   - [gma](#gma---gamemode-adventure)
   - [gmc](#gmc---gamemode-creative)
@@ -31,6 +43,26 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
 - [help](#help)
 - [moducorereload](#moducorereload)
 
+---
+
+##### `balance`
+- Aliases
+  - money
+  - bal
+- Usage: `/balance [target]`
+- Description: Check your balance or a target players.
+
+##### `eco`
+- Aliases
+  - economy
+- Usage: `/eco <set|give|take> <amount> <target>`
+- Description: Manage the money for other players.
+
+##### `pay`
+- Aliases
+  - None
+- Usage: `/pay <target> <amount>`
+- Description: Pay a player an amount of money.
 
 ---
 
@@ -57,6 +89,23 @@ For the "usages" below, `[arg]` means it is optional `<arg>` means required.
   - `gamemodespectator`
 - Usage: `/gmsp [target]`
 - Description: Set yourself or a target player to spectator.
+
+---
+
+##### Holograms
+For the commands below, note that all line/page numbers are 0 indexed, meaning the counting starts from 0. In situations where the argument is `[lines]`, you can provide multiple by using `\n`. All changes to lines are applied to the page you can see.
+- `/holo create <name> [lines]`
+- `/holo delete <name>`
+- `/holo addline <name> <line>`
+- `/holo setline <name> <line number> <content>`
+- `/holo insertline <name> <line number> <content>`
+- `/holo deleteline <name> <line number>`
+- `/holo addpage <name> [lines]`
+- `/holo setpage <name> <page number> [lines]`
+- `/holo insertpage <name> <page number> [lines]`
+- `/holo deletepage <name> <page number> [lines]`
+- `/holo nextpage <name> [target]`
+- `/holo previouspage <name> [target]`
 
 ---
 

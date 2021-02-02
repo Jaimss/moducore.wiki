@@ -7,7 +7,9 @@ The default is `en-US`, however you can set the [`lang_file`](https://github.com
 
 #### Default
 ```yml
-# {color_name} will be replaced in all strings with the value of the color specified below.
+# {color_whatever} will be replaced in all strings where `whatever: "blah"` exists below
+# This means you can add your own "css" variables if you like and have custom color palletes defined.
+# SUPPORTS HEX for 1.16+
 colors:
   gray: "&8"
   green: "&a"
@@ -15,22 +17,49 @@ colors:
   neutral: "&e"
   accent: "&3"
   name: "&6"
-# {prefix_name} will be replaced in all strings with the value of the color specified below
+# {prefix_name} will be replaced in all strings with the value of the color specified below.
+# Similar to above you can have custom prefixes defined that you can use anywhere in the Lang File.
 prefix:
   good: "{color_gray}({color_green}!{color_gray}){color_green}"
   bad: "{color_gray}({color_red}!{color_gray}){color_red}"
   neutral: "{color_gray}({color_neutral}!{color_gray}){color_neutral}"
   info: "{color_gray}&l»{color_accent}"
+# The default message sent when someone moves before the teleportation timer.
+teleportation_cancelled: "{prefix_bad} Teleportation cancelled because you moved!"
 # {permission} will be replaced with the permission node the player needs.
 no_permission: "{prefix_bad} You do not have permission! &7({permission})"
+# Sent to console when they cant run the command they are trying to.
 no_console_command: "{prefix_bad} This command is not intended for console use. Please run as a player."
+# If a player provides a numerical argument, but it isn't a valid number. For example `/give oak_wood eleven`
+# instead of `/give oak_wood 11`
 invalid_number: "{prefix_bad} Invalid number! Using default if one exists."
+# sent to a player if the target of their command is unable to be found.
 target_not_found: "{prefix_bad} No player found matching {color_name}{target}."
-chat_format: "{color_name}%moducore_displayname% &8&l»&f "
+# Use this to set the chat format. ModuCore is focused more on big picture things, so if you are looking for a much
+# Bigger chat plugin with more support for different formats, channels, etc, I suggest you disable the chat module and check out another
+# Chat based plugin
+chat_format: "%luckperms_prefix% {color_name}%moducore_displayname% &8&l»&f "
+# The message that will be sent when players join the server.
 join_message: "{prefix_good} {color_name}%moducore_displayname% {color_green}has logged in!"
+# The message that will be sent when players leave the server.
 quit_message: "{prefix_bad} {color_name}%moducore_displayname% {color_red}has logged out!"
+economy:
+  balance: "{prefix_good} {color_name}%moducore_displayname%'s {color_green}balance is {color_accent}{balance}."
+  insufficient_funds: "{prefix_bad} Insufficient Funds!"
+  # sent to the person who paid
+  pay: "{prefix_good} Sent {color_accent}{amount} {color_green}to {color_name}%moducore_displayname%."
+  # sent to the person who recieved
+  paid: "{prefix_good} Recieved {color_accent}{amount} {color_green}from {color_name}%moducore_displayname%."
+  set: "{prefix_good} Set {color_name}%moducore_displayname%'s {color_green}balance to {color_accent}{amount}."
+  set_target: "{prefix_good} Your balance has been set to {color_accent}{amount}."
+  take: "{prefix_good} Took {color_accent}{amount} {color_green}from {color_name}%moducore_displayname%'s {color_green}balance."
+  take_target: "{prefix_bad} {color_accent}{amount} {color_red}has been taken from your balance."
+  give: "{prefix_good} Gave {color_accent}{amount} {color_green}to {color_name}%moducore_displayname%."
+  give_target: "{prefix_good} {color_accent}{amount} {color_green}has been added to your balance."
 gamemode:
+  # Sent to the player whose gamemode was changed.
   changed: "{prefix_good} Your gamemode has been changed to {color_accent}{new}."
+  # Sent to the sender if the target is not the same as the sender
   changed_target: "{prefix_good} You changed {color_name}%moducore_displayname%'s {color_green}gamemode from {color_accent}{old} {color_green}to {color_accent}{new}."
 repair:
   success: "{prefix_good} Your item has been repaired."
@@ -38,11 +67,43 @@ repair:
 repair_all:
   success: "{prefix_good} All of your items have been repaired!"
   success_target: "{prefix_good} You repaired all of {color_name}%moducore_displayname%'s {color_green}items."
+spawn:
+  set: "{prefix_good} Set spawn to your current location."
+  teleport: "{prefix_good} Teleporting to spawn in {color_accent}{cooldown} seconds..."
+  teleported: "{prefix_good} Teleported to spawn!"
+  teleported_target: "{prefix_good} Teleported {color_name}%moducore_displayname% {color_green}to spawn."
 speed:
   fly_success: "{prefix_good} Your fly speed has been set to {color_accent}{amount}."
   fly_success_target: "{prefix_good} You set {color_name}%moducore_displayname%'s {color_green}fly speed to {color_accent}{amount}."
   walk_success: "{prefix_good} Your walk speed has been set to {color_accent}{amount}."
   walk_success_target: "{prefix_good} You set {color_name}%moducore_displayname%'s {color_green}walk speed to {color_accent}{amount}."
+teleport:
+  general:
+    # Sent to a player when they teleport to someone.
+    success: "{prefix_good} You teleported to {color_name}%moducore_displayname%."
+    # Sent to a player when someone teleports to them.
+    success_target: "{prefix_good} {color_name}%moducore_displayname% {color_green}has teleported to you."
+  tp_to_player:
+    # Sent to someone who teleports a player to another player. player is who was teleported, target is who was teleported to
+    success: "{prefix_good} Successfully teleported {color_name}{player} {color_green}to {color_name}{target}."
+    # Sent to a player when they are teleported to another player.
+    teleport: "{prefix_good} You have been teleported to {color_name}%moducore_displayname%."
+    # Sent to a player when a player is teleported to them.
+    teleport_to_you: "{prefix_good} {color_name}%moducore_displayname% {color_green}has been teleported to you."
+  here:
+    success: "{prefix_good} You teleported {color_name}%moducore_displayname% {color_green}to you."
+    success_target: "{prefix_good} You have been teleported to {color_name}%moducore_displayname%."
+  position:
+    # You can include {world} for the world name.
+    success: "{prefix_good} You have been teleported to {color_accent}{x}, {y}, {z}."
+    success_target: "{prefix_good} You have teleported {color_name}%moducore_displayname% {color_green}to {color_accent}{x}, {y}, {z}."
+warp:
+  not_found: "{prefix_good} Warp not found with name {color_accent}{name}."
+  set: "{prefix_good} Set warp {color_accent}{name}."
+  delete: "{prefix_good} Successfully deleted {name}."
+  teleporting: "{prefix_good} Teleporting to {color_accent}{name} {color_green}in {color_accent}{cooldown} seconds."
+  teleported: "{prefix_good} Teleported to {color_accent}{name}."
+  teleported_target: "{prefix_good} Teleported {color_name}%moducore_displayname% {color_green} to {color_accent}{name}."
 clear:
   success: "{prefix_good} Your inventory has been cleared."
   success_target: "{prefix_good} You have cleared {color_name}%moducore_displayname%'s {color_green}inventory."
@@ -63,9 +124,46 @@ heal:
   success_target: "{prefix_good} You have healed {color_name}%moducore_displayname%."
 help:
   header: "{color_accent}&lModuCore - Help Menu {color_gray}(Filter: {filter})"
-  not_found: "{prefix_bad} No command found matching {color_accent}{name}. {red}Try {color_accent}/help {red} for a list of commands!"
+  invalid_page: "{prefix_bad} Invalid Page!"
+  not_found: "{prefix_bad} No command found matching {color_accent}{name}. {color_red}Try {color_accent}/help {color_red} for a list of commands!"
   command_usage: "{prefix_neutral} {usage}"
   command_description: "{prefix_info} {description}"
+hologram:
+  # Sent when the hologram name you specify is unable to be found.
+  not_found: "{prefix_bad} No hologram found with name {color_accent}{name}."
+  create:
+    # Sent when a hologram is successfully created.
+    success: "{prefix_good} Successfully created a hologram with name {color_accent}{name}."
+    # Sent if you try to create a hologram that already exists.
+    failure_two_holograms_with_same_name: "{prefix_bad} You can not create two holograms with the same name!"
+  delete:
+    # Sent if you successfully delete a hologram.
+    success: "{prefix_good} Successfully deleted hologram with name {color_accent}{name}."
+  # Sent if you are not viewing the hologram when you try to modify it
+  # This is a thing because modifying the lines of a hologram modifies the page you are looking at, so if you aren't
+  # looking at a page, it won't work!
+  not_looking_at_any_pages: "{prefix_bad} You can not perform this operation because you are not viewing any pages of this hologram."
+  # Sent if the line/page index is too big or too small relative to the lines/pages size.
+  index_out_of_bounds: "{prefix_bad} You can not perform this action on the specified index, as it is less than 0 or exceeds the size."
+  line:
+    success: "{prefix_good} Successfully modified the lines of this hologram!"
+  page:
+    switch_success: "{prefix_good} Successfully switched pages for you or your target."
+    mod_success: "{prefix_good} Successfully modified the pages of this hologram!"
+home:
+  not_found: "{prefix_bad} No home found by the name {color_accent}{name}. &7(Names are case-sensitive.)"
+  teleporting: "{prefix_good} Teleporting to your home &7({name}) {color_green}in {color_accent}{cooldown} seconds..."
+  set_success: "{prefix_good} Successfully set a home named {color_accent}{name}! {color_green}If this was a mistake type {color_accent}undo {color_green}in chat in the next {color_accent}{time}s {color_green}to cancel it!"
+  set_failure: "{prefix_bad} You already have too many homes."
+  homes: "{prefix_neutral} {color_name}%moducore_displayname%'s {color_neutral}Homes: {homes}"
+  delhome_success: "{prefix_good} Successfully deleted a home named {color_accent}{name}."
+  home_success: "{prefix_good} Successfully teleported to home with name {color_accent}{name}!"
+  home_success_target: "{prefix_good} Successfully teleported to {color_name}%moducore_displayname%'s {color_green}home with name {color_accent}{name}."
+  delhome_success_target: "{prefix_good} Successfully deleted {color_name}%moducore_displayname%'s {color_green}home named {color_accent}{name}."
+  set_undone: "{prefix_good} Successfully undid the home creation."
+ping:
+  your_ping: "{prefix_neutral} Your ping is {color_accent}{ping}ms."
+  target_ping: "{prefix_neutral} {color_name}%moducore_displayname%'s {color_neutral}ping is {color_accent}{ping}ms."
 nickname:
   # A nickname is invalid if it doesn't match the regex set in the config, or it is used by another player.
   invalid: "{prefix_bad} Invalid nickname! Please try again."
@@ -74,6 +172,11 @@ nickname:
 unnick:
   success: "{prefix_good} Your nickname was removed."
   success_target: "{prefix_good} Sucessfully removed {color_name}%moducore_displayname%'s {color_green}nickname!"
+sudo: "{prefix_good} Forcing {color_name}%moducore_displayname% {color_green}to run {color_accent}{command}."
 reload:
   success: "{prefix_good} Successfully reloaded ModuCore! All changes have taken effect."
+time:
+  success: "{prefix_good} Successfully set the time to {color_accent}{time}."
+weather:
+  success: "{prefix_good} Successfully set the weather to {color_accent}{weather}."
 ```

@@ -10,3 +10,8 @@ Placeholder | Description
 --- | ---
 `%moducore_displayname%` | The player's displayname.
 `%moducore_online_since%` | How long the player has been online.
+`%moducore_balance%` | The players raw balance
+`%moducore_balance_formatted%` | A formatted string with they balance
+`%moducore_economy_currency_symbol% | The currency symbol defined in your config.
+`%moducore_uptime% | The time since the server started.
+`%moducore_tps% | The average TPS of the server over the last 15 minutes.

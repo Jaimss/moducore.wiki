@@ -2,7 +2,7 @@ Page Updated `v0.0.1`
 ## `warps.yml` - Warps File
 Contains the warps and spawn location of the server. Try not to modify this manually!
 ### Default
-```
+```yml
 # The spawn location. It is best to use /setspawn to modify this.
 spawn:
   worldName: "world"

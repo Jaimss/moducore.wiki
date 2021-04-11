@@ -1,4 +1,4 @@
-Page Updated `v0.0.1`.
+Page Updated `7f40af8`.
 ## ModuCore Permissions
 - Sections
   - [Admin](#admin-permission)
@@ -81,12 +81,16 @@ Commands try to follow the format `moducore.command.name` and `moducore.command.
 * `moducore.command.teleport_pos`
 * `moducore.command.random_teleport`
 * `moducore.command.random_teleport.others`
+* `moducore.command.teleportrequest.teleportrequest`
+* `moducore.command.teleportrequest.teleportaccept`
+* `moducore.command.teleportrequest.teleportdeny`
 * `moducore.warp.<name>`
   * `<name` is the name of the warp
 * `moducore.command.setwarp`
 * `moducore.command.delwarp`
 * `moducore.command.warp`
 * `mdoucore.command.warp_others`
+* `moducore.command.broadcast`
 * `moducore.command.clear`
 * `moducore.command.clear.others`
 * `moducore.command.dispose`
@@ -107,9 +111,22 @@ Commands try to follow the format `moducore.command.name` and `moducore.command.
 * `moducore.command.home.others`
 * `moducore.command.delhome`
 * `moducore.command.delhome.others`
+* `moducore.command.rename`
+* `moducore.command.rename.withformatsandcolor`
+* `moducore.command.setlore`
+* `moducore.command.setlore.withformatsandcolor`
+* `moducore.command.createkit`
+* `moducore.command.deletekit`
+* `moducore.command.kit.<kitname>`
+* `moducore.command.kit.others.<kitname>`
+* `moducore.kit.bypasscooldown.<kitname>`
+* `moducore.command.lockdown`
+* `moducore.lockdown.join.<group>`
 * `moducore.command.ping`
 * `moducore.command.ping.others`
 * `moducore.command.dump`
 * `moducore.command.reload`
 * `moducore.command.time`
 * `moducore.command.weather`
+* `moducore.command.ptime`
+* `moducore.command.pweather`

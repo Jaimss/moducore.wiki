@@ -33,6 +33,8 @@ no_console_command: "{prefix_bad} This command is not intended for console use. 
 # If a player provides a numerical argument, but it isn't a valid number. For example `/give oak_wood eleven`
 # instead of `/give oak_wood 11`
 invalid_number: "{prefix_bad} Invalid number! Using default if one exists."
+# sent if the number needs to be positive, but its not
+non_positive_number: "{prefix_bad} Invalid number! Must be positive!"
 # sent to a player if the target of their command is unable to be found.
 target_not_found: "{prefix_bad} No player found matching {color_name}{target}."
 # Use this to set the chat format. ModuCore is focused more on big picture things, so if you are looking for a much
@@ -97,6 +99,16 @@ teleport:
     # You can include {world} for the world name.
     success: "{prefix_good} You have been teleported to {color_accent}{x}, {y}, {z}."
     success_target: "{prefix_good} You have teleported {color_name}%moducore_displayname% {color_green}to {color_accent}{x}, {y}, {z}."
+  tpr:
+    already_sent_to_player: "{prefix_bad} You already sent a request to this player!"
+    no_pending_requests: "{prefix_bad} You do not have any pending teleport requests!"
+    request_accepted: "{prefix_good} Your teleport request to %moducore_displayname% has been accepted, teleporting in {color_accent}{cooldown} {color_green}seconds..."
+    request_accepted_target: "{prefix_good} Successfully accepted {color_name}%moducore_displayname%'s {color_green}teleport request!"
+    request_cancelled: "{prefix_good} Successfully cancelled your request to {color_name}%moducore_displayname%."
+    request_denied: "{prefix_bad} Your teleport request to %moducore_displayname% has been denied."
+    request_denied_target: "{prefix_good} Successfully denied %moducore_displayname%'s request!"
+    request_sent: "{prefix_good} Sent a teleport request to {color_name}%moducore_displayname%. {color_green}Type [{color_accent}/tpcancel](hover: {color_green}Click to Cancel|suggest: /tpcancel) {color_green}to cancel!"
+    request_received: "{prefix_good} {color_name}%moducore_displayname% {color_green}is requesting to teleport to you. Type [{color_accent}/tpaccept](hover: {color_green}Click to Accept|suggest: /tpaccept) {color_green}to accept or [{color_accent}/tpdeny](hover: {color_red}Click to Deny|suggest: /tpdeny) {color_green}to deny."
 warp:
   not_found: "{prefix_good} Warp not found with name {color_accent}{name}."
   set: "{prefix_good} Set warp {color_accent}{name}."
@@ -129,6 +141,13 @@ help:
   command_usage: "{prefix_neutral} {usage}"
   command_description: "{prefix_info} {description}"
 hologram:
+  # Sent when you teleport a hologram to your location.
+  tphere: "{prefix_good} Teleported the hologram to your location!"
+  info:
+    # Sent to the player when they request the hologram info
+    header: "[{prefix_neutral} Hologram Info:](hover: {color_accent}Name: {name}\n{color_accent}Pages: {pages})"
+    page_title_format: "[{prefix_neutral} Page {index}:](hover: {color_accent}Lines: {lines})"
+    line_format: "[&3({index})&r - {line}](suggest: /holo setline {name} {index} {line})"
   # Sent when the hologram name you specify is unable to be found.
   not_found: "{prefix_bad} No hologram found with name {color_accent}{name}."
   create:
@@ -161,6 +180,26 @@ home:
   home_success_target: "{prefix_good} Successfully teleported to {color_name}%moducore_displayname%'s {color_green}home with name {color_accent}{name}."
   delhome_success_target: "{prefix_good} Successfully deleted {color_name}%moducore_displayname%'s {color_green}home named {color_accent}{name}."
   set_undone: "{prefix_good} Successfully undid the home creation."
+invalid_item: "{prefix_bad} Please hold a different item in your hand!"
+item_modification_success: "{prefix_good} Successfully modified your item!"
+kits:
+  available: "{prefix_neutral} Available Kits: {kits}"
+  already_exists: "{prefix_bad} A kit with this name already exists!"
+  # {amount} for the items amoumt, {cooldown} for the cooldown length, {name} for the kit name
+  created: "{prefix_good} Successfully created a kit named {color_accent}{name} {color_green}with a {color_accent}{cooldown} cooldown."
+  deleted: "{prefix_good} Successfully deleted a kit named {color_accent}{name}."
+  cooldown: "{prefix_bad} You are still on cooldown for this kit for {color_accent}{time}!"
+  claimed: "{prefix_good} Successfully claimed {color_accent}{name}!"
+  claimed_target: "{prefix_good} Successfully claimed {color_accent}{name} {color_green}for {color_name}%moducore_displayname%."
+  not_found: "{prefix_bad} No kit found named {color_accent}{name}!"
+lockdown:
+  set: "{prefix_good} Successfully locked down the server to users with the {color_accent}moducore.lockdown.join.{group} {color_green}permission."
+  removed: "{prefix_good} Successfully removed the lockdown."
+  # {group} will be replaced with the group name
+  cant_join: "{prefix_bad} This server is currently locked! Please join later!"
+  status:
+    locked: "{prefix_neutral} This server is currently locked with group: {color_accent}{group}."
+    unlocked: "{prefix_neutral} This server is currently unlocked. Anyone can join!"
 ping:
   your_ping: "{prefix_neutral} Your ping is {color_accent}{ping}ms."
   target_ping: "{prefix_neutral} {color_name}%moducore_displayname%'s {color_neutral}ping is {color_accent}{ping}ms."
@@ -175,8 +214,15 @@ unnick:
 sudo: "{prefix_good} Forcing {color_name}%moducore_displayname% {color_green}to run {color_accent}{command}."
 reload:
   success: "{prefix_good} Successfully reloaded ModuCore! All changes have taken effect."
+tps: "{prefix_neutral} Server TPS: {tps}"
 time:
   success: "{prefix_good} Successfully set the time to {color_accent}{time}."
 weather:
   success: "{prefix_good} Successfully set the weather to {color_accent}{weather}."
+ptime:
+  reset: "{prefix_good} Successfully reset your time to the server's time!"
+  success: "{prefix_good} Successfully set your time to {color_accent}{time}."
+pweather:
+  reset: "{prefix_good} Successfully reset your weather to the server's weather!"
+  success: "{prefix_good} Successfully set your weather to {color_accent}{weather}."
 ```

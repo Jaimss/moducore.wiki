@@ -1,4 +1,4 @@
-Page Updated `v0.0.1`
+Page Updated `7f40af8`
 ## `lang_en-US.yml` - Language File
 The Lang File default (as of the version above) is shown below. You can use the [config](https://github.com/Jaimss/moducore/wiki/Configuration-File#lang_file) to change the language.
 

@@ -1,4 +1,4 @@
-Page Updated `v0.0.1`
+Page Updated `7f40af8`
 ## ModuCore Commands
 See the [permissions page](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions) for more detailed permissions, but commands generally follow the format `moducore.command.name` or `moducore.command.name.others` to perform the command on other players.
 
@@ -24,6 +24,15 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
   - [home](#home)
   - [homes](#homes)
   - [sethome](#sethome)
+- Item Commands
+  - [rename](#rename)
+  - [setlore](#setlore)
+- Kits
+  - [kit](#kit)
+  - [createkit](#createkit)
+  - [deletekit](#deletekit)
+- Lockdown
+  - [lockdown](#lockdown)
 - Gamemode
   - [gma](#gma---gamemode-adventure)
   - [gmc](#gmc---gamemode-creative)
@@ -48,10 +57,15 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
   - [teleporthere](#teleporthere)
   - [teleportplayertoplayer](#teleportplayertoplayer)
   - [teleportposition](#teleportposition)
+  - [tpa](#tpa)
+  - [tpaccept](#tpaccept)
+  - [tpdeny](#tpdeny)
+  - [tpcancel](#tpcancel)
 - Warp
   - [deletewarp](#delwarp)
   - [setwarp](#setwarp)
   - [warp](#warp)
+- [broadcast](#broadcast)
 - [clear](#clear)
 - [dispose](#dispose)
 - [feed](#feed)
@@ -65,6 +79,8 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
 - [tps](#tps)
 - [time](#time)
 - [weather](#weather)
+- [ptime](#ptime)
+- [pweather](#pweather)
 - [moducorereload](#moducorereload)
 
 ---
@@ -156,6 +172,48 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
   - None
 - Usage: `/sethome [name]`
 - Description: Set a home with a specific name.
+
+---
+
+##### `rename`
+- Aliases
+  - None
+- Usage: `/rename <name>`
+- Description: Rename an item.
+
+##### `setlore`
+- Aliases
+  - None
+- Usage: `/setlore <lore (new lines separated by \n)>`
+- Description: Set the lore of an item.
+
+---
+
+##### `kit`
+- Aliases
+  - None
+- Usage: `/kit <name>`
+- Description: Claim a kit
+
+##### `createkit`
+- Aliases
+  - None
+- Usage: `/createkit <name> <cooldown in seconds>`
+- Description: Create a Kit consisting of the items in your inventory.
+
+##### `deletekit`
+- Aliases
+  - None
+- Usage: `/deletekit <name>`
+- Description: Delete a kit
+
+---
+
+##### `lockdown`
+- Aliases
+  - None
+- Usage: `/lockdown <group|none>`
+- Description: Lock the server down to a specific group. `moducore.lockdown.join.<group>` is required to join when a server is locked down. You can use "none" to turn off the lockdown.
 
 ---
 
@@ -251,6 +309,28 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 - Usage: `/teleportposition <x> <y> <z> [world]`
 - Description: Teleport to a position in a world.
 
+##### `tpa`
+- Aliases
+  - tpr
+  - teleportrequest
+- Usage: `/tpa <target>`
+- Description: Request to teleport to a player.
+
+##### `tpaccept`
+- Aliases: None
+- Usage: `/tpaccept`
+- Description: Accept a teleport request.
+
+##### `tpdeny`
+- Aliases: None
+- Usage: `/tpdeny`
+- Description: Deny a teleport request.
+
+##### `tpcancel`
+- Aliases: None
+- Usage: `/tpcancel`
+- Description: Cancel an outgoing teleport request
+
 ---
 
 ##### `delwarp`
@@ -270,6 +350,14 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
   - None
 - Usage: `/warp <name> [target]`
 - Description: Warp yourself or another player to a warp.
+
+---
+
+##### `broadcast`
+- Aliases
+  - None
+- Usage: `/broadcast <message>`
+- Description: Broadcast a message. Supports markdown and hex.
 
 ---
 
@@ -385,3 +473,19 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
   - None
 - Usage: `/weather <day|sun|storm|rain>`
 - Description: Set the weather.
+
+---
+
+##### `ptime`
+- Aliases
+  - None
+- Usage: `/ptime <reset|morning|day|afternoon|sunset|night|midnight|<number>>`
+- Description: Set your personal time. Provide a preset or a number.
+
+---
+
+##### `pweather`
+- Aliases
+  - None
+- Usage: `/weather <reset|day|sun|storm|rain>`
+- Description: Set your personal weather.

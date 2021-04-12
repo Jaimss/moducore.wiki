@@ -10,6 +10,7 @@
   - **[Placeholders](https://github.com/Jaimss/moducore/wiki/Placeholders)**
   - **[Markdown Chat](https://github.com/Jaimss/moducore/wiki/Markdown-Chat)**
   - **Plugin Files**
+    - **[`kits.yml`](https://github.com/Jaimss/moducore/wiki/Kits-File)**
     - **[`config.yml`](https://github.com/Jaimss/moducore/wiki/Configuration-File)**
     - **[`lang.yml`](https://github.com/Jaimss/moducore/wiki/Language-File)**
     - **[`modules.yml`](https://github.com/Jaimss/moducore/wiki/Modules-File)**

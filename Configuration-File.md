@@ -1,4 +1,4 @@
-Page Updated `v0.0.1`
+Page Updated `7f40af8`
 ## `config.yml` - Configuration File
 ```yml
 chatping:

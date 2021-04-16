@@ -1,4 +1,4 @@
-Page Updated `v0.0.1`.
+Page Updated `v0.6.2`.
 ## Installing ModuCore
 Installing ModuCore is very easy. 
 

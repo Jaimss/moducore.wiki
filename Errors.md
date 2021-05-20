@@ -1,0 +1,2 @@
+## Errors
+This page is a helpful place to come if you are getting an error. All of the default errors that ModuCore will spit out when something is wrong are documented here as well as a few common things that people do wrong.

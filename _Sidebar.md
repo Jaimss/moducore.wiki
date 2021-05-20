@@ -9,6 +9,7 @@
   - **[Permissions](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions)**
   - **[Placeholders](https://github.com/Jaimss/moducore/wiki/Placeholders)**
   - **[Markdown Chat](https://github.com/Jaimss/moducore/wiki/Markdown-Chat)**
+  - **[Errors](https://github.com/Jaimss/moducore/wiki/Errors)**
   - **Plugin Files**
     - **[`kits.yml`](https://github.com/Jaimss/moducore/wiki/Kits-File)**
     - **[`config.yml`](https://github.com/Jaimss/moducore/wiki/Configuration-File)**

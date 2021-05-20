@@ -6,6 +6,7 @@ Table of Contents
 - [`default_rtp_world_invalid`](#default_rtp_world_invalid)
 - [`kit_player_command_failed`](#kit_player_command_failed)
 - [`kit_console_command_failed`](#kit_console_command_failed)
+- [`kit_invalid_item`](#kit_invalid_item)
 
 ---
 
@@ -34,5 +35,19 @@ Sent when a player command for a kit isn't successful. This shouldn't ever happe
 
 ##### `kit_console_command_failed`
 Sent when a console command fails for a player. This shouldn't ever happen. If it does, please make a bug report.
+
+---
+
+##### `kit_invalid_item`
+Sent when kits are being loaded and one of the items in the list of items is not able to be deserialized correctly.
+
+This is usually because an item was edited manually and was messed up during that process. 
+
+The rest of the items will still be available in the kit, so you can see which ones are missing.
+
+**Steps to Resolve:**
+- claim or preview the kit in-game
+- see what item is missing from the kit
+- this is the item that broke. you can either remove it and add it back, or try and fix it yourself.
 
 ---

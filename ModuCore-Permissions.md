@@ -5,6 +5,8 @@ Page Updated `0.6.4`.
   - [Chat](#chat-permissions)
   - [Command](#command-permissions)
 
+I try to update this page as frequently as possible, however I can't always get to it. If you use LuckPerms, all available ModuCore permissions will be up to date for your specific version of ModuCore via tab completions when using LuckPerms.
+
 ### Admin Permission
 For all plugin permissions, you can give `moducore.admin`. *This is a dangerous permission to give!*
 

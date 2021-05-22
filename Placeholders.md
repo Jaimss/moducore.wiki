@@ -1,6 +1,9 @@
-Page Updated `v0.0.1`.
+Page Updated `0.6.4`.
 ## Placeholders
 ModuCore provides some placeholders to you through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
+
+## For use with MVDW PlaceholderAPI
+Please use the format `{placholderapi_moducoreplaceholder}` where `moducoreplaceholder` is the placeholder found below without the `%%`
 
 ### Important:
 **Do NOT get this confused with the custom `placeholders.yml` file. These are placeholders provided by ModuCore automatically.**

@@ -1,4 +1,4 @@
-Page Updated `7f40af8`
+Page Updated `0.6.4`
 ## ModuCore Commands
 See the [permissions page](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions) for more detailed permissions, but commands generally follow the format `moducore.command.name` or `moducore.command.name.others` to perform the command on other players.
 
@@ -41,6 +41,9 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
 - Nickname
   - [nickname](#nickname)
   - [unnick](#unnick)
+- Messaging
+  - [privatemessage](#privatemessage)
+  - [socialspy](#socialspy)
 - Repair
   - [repair](#repair)
   - [repairall](#repairall)
@@ -61,27 +64,35 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
   - [tpaccept](#tpaccept)
   - [tpdeny](#tpdeny)
   - [tpcancel](#tpcancel)
+- Time
+  - [ptime](#ptime)
+  - [time](#time)
 - Warp
   - [deletewarp](#delwarp)
   - [setwarp](#setwarp)
   - [warp](#warp)
+- Weather
+  - [pweather](#pweather)
+  - [weather](#weather)
 - [broadcast](#broadcast)
+- [chatcolor](#chatcolor)
 - [clear](#clear)
+- [craft](#craft)
 - [dispose](#dispose)
+- [enderchest](#enderchest)
 - [feed](#feed)
 - [fly](#fly)
 - [give](#give)
 - [heal](#heal)
 - [help](#help)
 - [moducoredump](#moducoredump)
+- [moducorereload](#moducorereload)
+- [more](#more)
+- [near](#near)
 - [ping](#ping)
 - [sudo](#sudo)
 - [tps](#tps)
-- [time](#time)
-- [weather](#weather)
-- [ptime](#ptime)
-- [pweather](#pweather)
-- [moducorereload](#moducorereload)
+- [top](#top)
 
 ---
 
@@ -231,6 +242,22 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `privatemessage`
+- Aliases
+  - pm
+  - msg
+  - privatemessage
+- Usage: `/pm <target> <message>`
+- Description: Send a private message to someone.
+
+##### `socialspy`
+- Aliases
+  - None
+- Usage: `/socialspy`
+- Description: Toggle on or off socialspy. This allows you to view anyone else's private messages if it is enabled.
+
+---
+
 ##### `repair`
 - Aliases
   - None
@@ -333,6 +360,18 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `ptime`
+- Aliases: None
+- Usage: `/ptime <reset | time>
+- Description: Set the time of day for your player.
+
+##### `time`
+- Aliases: None
+- Usage: `/time <time>
+- Description: Set the time of day for all players.
+
+---
+
 ##### `delwarp`
 - Aliases
   - deletewarp
@@ -353,11 +392,30 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `pweather`
+- Aliases: None
+- Usage: `/pweather <reset | time>`
+- Description: Set your personal weather.
+
+##### `weather`
+- Aliases: None
+- Usage: `/ptime <weather>`
+- Description: Set the server weather.
+
+---
+
 ##### `broadcast`
 - Aliases
   - None
 - Usage: `/broadcast <message>`
 - Description: Broadcast a message. Supports markdown and hex.
+
+---
+
+##### `chatcolor`
+- Aliases: None
+- Usage: `/chatcolor`
+- Description: Set your chat color.
 
 ---
 
@@ -370,12 +428,29 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `craft`
+- Aliases:
+  - wb
+  - workbench
+- Usage: `/craft`
+- Description: Open a crafting bench from anywhere.
+
+---
+
 ##### `dispose`
 - Aliases
   - `trash`
   - `disposal`
 - Usage: `/dispose`
 - Description: Throw items away into a dispose inventory.
+
+---
+
+##### `enderchest`
+- Aliases
+  - `ec`
+- Usage: `/ec [target]`
+- Description: Open your enderchest or a target players.
 
 ---
 
@@ -404,6 +479,13 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `hat`
+- Aliases: None
+- Usage: `/hat`
+- Description: Set the item in your hand as your hat.
+
+---
+
 ##### `heal`
 - Aliases
   - None
@@ -420,6 +502,13 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
+##### `invsee`
+- Aliases: None
+- Usage: `/invsee <target>`
+- Description: View a players inventory.
+
+---
+
 ##### `moducoredump`
 - Aliases
   - None
@@ -428,19 +517,33 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
-##### `ping`
-- Aliases
-  - None
-- Usage: `/ping [target]`
-- Description: Check your ping or another players.
-
----
-
 ##### `moducorereload`
 - Aliases
   - None
 - Usage: `/moducorereload`
 - Description: Reload ModuCore.
+
+---
+
+##### `more`
+- Aliases: None
+- Usage `/more [amount]`
+- Description: set this amount to its max stack size (or amount if provided)
+
+---
+
+##### `near`
+- Aliases: None
+- Usage: `/near`
+- Description: Find the nearest player to yourself
+
+---
+
+##### `ping`
+- Aliases
+  - None
+- Usage: `/ping [target]`
+- Description: Check your ping or another players.
 
 ---
 
@@ -460,32 +563,7 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 
 ---
 
-##### `time`
-- Aliases
-  - None
-- Usage: `/time <morning|day|afternoon|sunset|night|midnight|<number>>`
-- Description: Set the server time. Provide a preset or a number.
-
----
-
-##### `weather`
-- Aliases
-  - None
-- Usage: `/weather <day|sun|storm|rain>`
-- Description: Set the weather.
-
----
-
-##### `ptime`
-- Aliases
-  - None
-- Usage: `/ptime <reset|morning|day|afternoon|sunset|night|midnight|<number>>`
-- Description: Set your personal time. Provide a preset or a number.
-
----
-
-##### `pweather`
-- Aliases
-  - None
-- Usage: `/weather <reset|day|sun|storm|rain>`
-- Description: Set your personal weather.
+##### `top`
+- Aliases: None
+- Usage: `/top`
+- Description: Navigate to the highest block at your current location.

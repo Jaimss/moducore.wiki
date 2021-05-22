@@ -1,4 +1,4 @@
-Page Updated `7f40af8`.
+Page Updated `0.6.4`.
 ## ModuCore Permissions
 - Sections
   - [Admin](#admin-permission)
@@ -9,7 +9,7 @@ Page Updated `7f40af8`.
 For all plugin permissions, you can give `moducore.admin`. *This is a dangerous permission to give!*
 
 ### Chat Permissions
-Default colors refer to the `/chatcolor` command that is coming soon.
+Default colors refer to the `/chatcolor` command.
 **Permission**                      | **Description**
 ---                                 | ---
 `moducore.chat.*`                      | Gives all of the following chat permissions
@@ -62,8 +62,14 @@ Commands try to follow the format `moducore.command.name` and `moducore.command.
 * `moducore.command.gamemode.spectator.others`
 * `moducore.command.nickname`
 * `moducore.command.nickname.others`
+* `moducore.command.nickname.format.color`
 * `moducore.command.unnick`
 * `moducore.command.unnick.others`
+* `moducore.command.socialspy`
+* `moducore.command.privatemessage`
+* `moducore.command.more`
+* `moducore.command.near`
+* `moducore.command.top`
 * `moducore.command.repair`
 * `moducore.command.repair.others`
 * `moducore.command.repairall`
@@ -81,27 +87,35 @@ Commands try to follow the format `moducore.command.name` and `moducore.command.
 * `moducore.command.teleport_pos`
 * `moducore.command.random_teleport`
 * `moducore.command.random_teleport.others`
+* `moducore.command.teleportrequest.bypasscooldown`
 * `moducore.command.teleportrequest.teleportrequest`
 * `moducore.command.teleportrequest.teleportaccept`
 * `moducore.command.teleportrequest.teleportdeny`
 * `moducore.warp.<name>`
-  * `<name` is the name of the warp
+  * `<name>` is the name of the warp
+* `moducore.warp.<name>.others`
+  * `<name>` is the name of the warp
 * `moducore.command.setwarp`
 * `moducore.command.delwarp`
-* `moducore.command.warp`
-* `mdoucore.command.warp_others`
 * `moducore.command.broadcast`
 * `moducore.command.clear`
 * `moducore.command.clear.others`
+* `moducore.command.chatcolor`
+* `moducore.command.craft`
 * `moducore.command.dispose`
+* `moducore.command.enderchest`
+* `moducore.command.enderchest.others`
+* `moducore.command.enderchest.others.modify`
 * `moducore.command.feed`
 * `moducore.command.feed.others`
 * `moducore.command.fly`
 * `moducore.command.fly.others`
 * `moducore.command.give`
 * `moducore.command.give.others`
+* `moducore.command.hat`
 * `moducore.command.heal`
 * `moducore.command.heal.others`
+* `moducore.command.invsee`
 * `moducore.command.hologram`
 * `moducore.command.sethome.<amount>`
   * `<amount>` is the amount of homes, up to 100.

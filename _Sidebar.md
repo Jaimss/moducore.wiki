@@ -18,3 +18,4 @@
     - **[`placeholders.yml`](https://github.com/Jaimss/moducore/wiki/Placeholders-File)**
     - **[`sign_commands.yml`](https://github.com/Jaimss/moducore/wiki/Sign-Commands-File)**
     - **[`warps.yml`](https://github.com/Jaimss/moducore/wiki/Warps-File)**
+  - **[Version Support](https://github.com/Jaimss/moducore/wiki/Version-Support)**

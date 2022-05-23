@@ -29,3 +29,12 @@ Also note, in situations where the argument is `[lines]`, you can provide multip
   - Move to the next page for a specific person. This will hide the hologram if you execute this while the player is looking at the last page.
 - `/holo previouspage <name> [target]`
   - Move to the previous page for a specific person. This will allow you to hide the hologram if you execute this while the player is looking at the last page.
+
+### Placeholders
+Placeholders will update every couple of seconds.
+
+### Formatting
+All colors and formats are allowed in your hologram lines.
+
+### Pagination
+Holograms support pages. If you have pages, a bottom line will appear with instructions on how to move left and right. A left click moves back one page, a right click moves forward one page.

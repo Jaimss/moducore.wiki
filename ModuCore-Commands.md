@@ -1,4 +1,4 @@
-Page Updated `0.6.4`
+Page Updated `0.7.1`
 ## ModuCore Commands
 See the [permissions page](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions) for more detailed permissions, but commands generally follow the format `moducore.command.name` or `moducore.command.name.others` to perform the command on other players.
 
@@ -309,6 +309,7 @@ For the commands below, note that all line/page numbers are 0 indexed, meaning t
 ##### `randomteleport`
 - Aliases
   - rtp
+  - wild
 - Usage: `/randomteleport [target]`
 - Description: Teleport yourself or a target randomly.
 

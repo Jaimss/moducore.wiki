@@ -1,9 +1,10 @@
-Page Updated `v0.6.2`.
+Page Updated `v0.7.1`.
 ## Installing ModuCore
 Installing ModuCore is very easy. 
 
 ### Requirements
-- ModuCore requires Java 11, in many cases Java 8 will cause errors.
+- ModuCore requires Java 17.
+- Install all dependencies mentioned below.
 
 ### Steps
 - Download the [latest version](https://github.com/Jaimss/moducore/releases/latest), and place it in your `plugins` folder.

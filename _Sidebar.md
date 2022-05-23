@@ -6,6 +6,7 @@
 - **ModuCore Plugin**
   - **[Installation](https://github.com/Jaimss/moducore/wiki/Installing-ModuCore)**
   - **[Commands](https://github.com/Jaimss/moducore/wiki/ModuCore-Commands)**
+  - **[Holograms](https://github.com/Jaimss/moducore/wiki/Holograms)**
   - **[Permissions](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions)**
   - **[Placeholders](https://github.com/Jaimss/moducore/wiki/Placeholders)**
   - **[Markdown Chat](https://github.com/Jaimss/moducore/wiki/Markdown-Chat)**

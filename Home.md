@@ -1,7 +1,13 @@
-Page Updated `v0.0.1`.
-## ModuCore Wiki
-This is the ModuCore wiki. You can learn about the Developer API, as well as the plugin itself here. Check out the sidebar for more!
+Page Updated `v0.8.0`
+<p align="center">
+<img src="https://github.com/Jaimss/moducore/raw/master/assets/moducore-header.png" />
+</p>
 
-ModuCore was built for customization and freedom when it comes to the settings, look and feel of the plugin. Everything that can be modular is modular (meaning it can be enabled/disabled, often on the fly without a restart). The Developer API is intended to give server owners who know Java/Kotlin the ability to modify/use the features of the plugin in their own plugins.
+## ModuCore Wiki Pages
+The ModuCore wiki was designed to explain how to use and configure ModuCore to fit your server's needs.
 
-If you have any questions, please join the discord below!
+Popular Pages:
+- [Installation](https://github.com/Jaimss/moducore/wiki/Installing-ModuCore)
+- [Developer API](https://github.com/Jaimss/moducore/wiki/Developer-API)
+
+For all other information, please use the sidebar!

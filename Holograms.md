@@ -1,6 +1,9 @@
-Page Updated `v0.7.1`.
-
+Page Updated `v0.8.0`
 ## Holograms
+<p align="center">
+<img src="https://github.com/Jaimss/moducore/blob/master/assets/hologram-example.png?raw=true" />
+</p>
+
 For the commands below, note that all line/page numbers are 0 indexed, meaning the counting starts from 0. 
 
 Also note, in situations where the argument is `[lines]`, you can provide multiple by using `\n`. All changes to lines are applied to the page you can see.
@@ -31,10 +34,10 @@ Also note, in situations where the argument is `[lines]`, you can provide multip
   - Move to the previous page for a specific person. This will allow you to hide the hologram if you execute this while the player is looking at the last page.
 
 ### Placeholders
-Placeholders will update every couple of seconds.
+Placeholders will update every second.
 
 ### Formatting
-All colors and formats are allowed in your hologram lines.
+All colors and formats are allowed in your hologram lines. Legacy and [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage) formats will work.
 
 ### Pagination
-Holograms support pages. If you have pages, a bottom line will appear with instructions on how to move left and right. A left click moves back one page, a right click moves forward one page.
+Holograms support pages. If you have pages, a bottom line will appear with instructions on how to move left and right. A left click moves back one page, and a right click moves forward one page.

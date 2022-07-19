@@ -1,4 +1,4 @@
-Page Updated `0.6.4`.
+Page Updated `0.8.0`.
 ## ModuCore Permissions
 - Sections
   - [Admin](#admin-permission)
@@ -14,20 +14,10 @@ For all plugin permissions, you can give `moducore.admin`. *This is a dangerous 
 Default colors refer to the `/chatcolor` command.
 **Permission**                      | **Description**
 ---                                 | ---
-`moducore.chat.*`                      | Gives all of the following chat permissions
-`moducore.chat.defaultcolor`           | Let a user set a default chat color.
-`moducore.chat.markdown.*`             | Access to all markdown syntax's in chat.
-`moducore.chat.markdown.bold`          | Access to **bold**.
-`moducore.chat.markdown.italic`        | Access to *italic*. 
-`moducore.chat.markdown.strikethrough` | Access to ~strikethrough~.
-`moducore.chat.markdown.underline`     | Access to underline.
-`moducore.chat.markdown.obfuscated`    | Access to obfuscated.
-`moducore.chat.markdown.color`         | Access to color.
-`moducore.chat.markdown.hex`           | Access to hex.
-`moducore.chat.markdown.gradient`      | Access to gradient.
-`moducore.chat.markdown.rainbow`       | Access to rainbow.
-`moducore.chat.markdown.actions`       | Access to use actions. This is a dangerous permission to grant, because it can be used to run commands for other players in chat.
-`moducore.chat.color.*`         | Access to all default colors.
+`moducore.chat.tag.{tag}`       | Access to the [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage) `{tag}`
+`moducore.chat.tag.{decoration}`| Access to the [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage) `{decoration}`
+`moducore.chat.url`             | Access to have URLs automatically formatted to click events.
+`moducore.chat.color.custom`    | Access to custom default chat colors.
 `moducore.chat.color.purple`    | Access to the default color purple.
 `moducore.chat.color.magenta`   | Access to the default color magenta.
 `moducore.chat.color.pink`      | Access to the default color pink.

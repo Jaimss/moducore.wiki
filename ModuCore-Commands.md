@@ -1,4 +1,4 @@
-Page Updated `0.7.1`
+Page Updated `v0.8.0`
 ## ModuCore Commands
 See the [permissions page](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions) for more detailed permissions, but commands generally follow the format `moducore.command.name` or `moducore.command.name.others` to perform the command on other players.
 
@@ -18,6 +18,11 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
   - [balance](#balance)
   - [eco](#eco)
   - [pay](#pay)
+- Gamemode
+  - [gma](#gma---gamemode-adventure)
+  - [gmc](#gmc---gamemode-creative)
+  - [gms](#gms---gamemode-survival)
+  - [gmsp](#gmsp---gamemode-spectator)
 - [Holograms](#holograms)
 - Home
   - [delhome](#delhome)
@@ -33,17 +38,13 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
   - [deletekit](#deletekit)
 - Lockdown
   - [lockdown](#lockdown)
-- Gamemode
-  - [gma](#gma---gamemode-adventure)
-  - [gmc](#gmc---gamemode-creative)
-  - [gms](#gms---gamemode-survival)
-  - [gmsp](#gmsp---gamemode-spectator)
 - Nickname
   - [nickname](#nickname)
   - [unnick](#unnick)
 - Messaging
   - [privatemessage](#privatemessage)
   - [socialspy](#socialspy)
+  - [reply](#reply)
 - Repair
   - [repair](#repair)
   - [repairall](#repairall)
@@ -83,8 +84,10 @@ All Commands can be prefixed by `mc` if needed. For example `/fly` and `/mcfly` 
 - [feed](#feed)
 - [fly](#fly)
 - [give](#give)
+- [hat](#hat)
 - [heal](#heal)
 - [help](#help)
+- [invsee](#invsee)
 - [moducoredump](#moducoredump)
 - [moducorereload](#moducorereload)
 - [more](#more)
@@ -243,6 +246,12 @@ This section has been migrated to the new [holograms wiki](https://github.com/Ja
   - None
 - Usage: `/socialspy`
 - Description: Toggle on or off socialspy. This allows you to view anyone else's private messages if it is enabled.
+
+##### `reply`
+- Aliases
+  - r
+- Usage: `/r <message>`
+- Description: Reply to the previous message sent to you.
 
 ---
 

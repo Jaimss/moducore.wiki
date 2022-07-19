@@ -1,6 +1,6 @@
 Page Updated `v0.8.0`
 ## MiniMessage
-MiniMessage is a wonderful format while allows for sending messages with colors, hex, certain events, and much more!
+MiniMessage is a wonderful format while allows for sending messages with colors, hex, gradients, rainbows, certain events, and much more!
 
 In ModuCore, MiniMessage is supported **everywhere** as of `v0.8.0`. Legacy colors and formats like `&3` and `&o` will work as well for a while, however, it is recommended to start using MiniMessage as soon as possible.
 

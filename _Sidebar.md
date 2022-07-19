@@ -1,6 +1,7 @@
 - **[ModuCore Wiki](https://github.com/Jaimss/moducore/wiki)**
 - **ModuCore Plugin**
   - **[Installation](https://github.com/Jaimss/moducore/wiki/Installing-ModuCore)**
+  - **[Upgrading](https://github.com/Jaimss/moducore/wiki/Upgrading)**
   - **[Commands](https://github.com/Jaimss/moducore/wiki/ModuCore-Commands)**
   - **[Holograms](https://github.com/Jaimss/moducore/wiki/Holograms)**
   - **[Permissions](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions)**

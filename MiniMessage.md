@@ -9,3 +9,9 @@ MiniMessage is supported in chat, and has some slightly different permissions fr
 
 ## The Format?
 MiniMessage is a part of the [Kyori Adventure Library](https://docs.adventure.kyori.net/). The format specification can be found at [https://docs.adventure.kyori.net/minimessage/format.html](https://docs.adventure.kyori.net/minimessage/format.html)
+
+### Chat Permission - Tags
+Available tags can be found at the format link above. The list of possible tags is `[color, reset, click, hover, keybind, translatable, insertion, rainbow, gradient, transition, font, newline, selector]`
+
+### Chat Permission - Decorations
+Available Decorations can be found at the format link above. The list of possible decorations is `[bold, italic, underlined, strikethrough, obfuscated]`

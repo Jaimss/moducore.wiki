@@ -14,8 +14,8 @@ For all plugin permissions, you can give `moducore.admin`. *This is a dangerous 
 Default colors refer to the `/chatcolor` command.
 **Permission**                      | **Description**
 ---                                 | ---
-`moducore.chat.tag.{tag}`       | Access to the [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage) `{tag}`
-`moducore.chat.tag.{decoration}`| Access to the [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage) `{decoration}`
+`moducore.chat.tag.{tag}`       | Access to the [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage#chat-permission---tags) `{tag}`
+`moducore.chat.tag.{decoration}`| Access to the [MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage#chat-permission---decorations) `{decoration}`
 `moducore.chat.url`             | Access to have URLs automatically formatted to click events.
 `moducore.chat.color.custom`    | Access to custom default chat colors.
 `moducore.chat.color.purple`    | Access to the default color purple.

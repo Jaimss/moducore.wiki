@@ -1,4 +1,4 @@
-Page Updated `0.6.4`.
+Page Updated `v0.8.0`.
 ## Placeholders
 ModuCore provides some placeholders to you through [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/).
 

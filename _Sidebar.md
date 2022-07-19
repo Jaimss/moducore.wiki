@@ -5,7 +5,6 @@
   - **[Holograms](https://github.com/Jaimss/moducore/wiki/Holograms)**
   - **[Permissions](https://github.com/Jaimss/moducore/wiki/ModuCore-Permissions)**
   - **[Placeholders](https://github.com/Jaimss/moducore/wiki/Placeholders)**
-  - **[Markdown Chat](https://github.com/Jaimss/moducore/wiki/Markdown-Chat)**
   - **[MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage)**
   - **[Errors](https://github.com/Jaimss/moducore/wiki/Errors)**
   - **Plugin Files**

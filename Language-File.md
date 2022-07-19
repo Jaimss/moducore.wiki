@@ -1,4 +1,4 @@
-Page Updated `7f40af8`
+Page Updated `v0.8.0`
 ## `lang_en-US.yml` - Language File
 The Lang File default (as of the version above) is shown below. You can use the [config](https://github.com/Jaimss/moducore/wiki/Configuration-File#lang_file) to change the language.
 
@@ -11,23 +11,25 @@ The default is `en-US`, however you can set the [`lang_file`](https://github.com
 # This means you can add your own "css" variables if you like and have custom color palletes defined.
 # SUPPORTS HEX for 1.16+
 colors:
-  gray: "&8"
-  green: "&a"
-  red: "&c"
-  neutral: "&e"
-  accent: "&3"
-  name: "&6"
+  white: "<white>"
+  light_gray: "<gray>"
+  gray: "<dark_gray>"
+  green: "<green>"
+  red: "<red>"
+  neutral: "<yellow>"
+  accent: "<dark_aqua>"
+  name: "<gold>"
 # {prefix_name} will be replaced in all strings with the value of the color specified below.
 # Similar to above you can have custom prefixes defined that you can use anywhere in the Lang File.
 prefix:
   good: "{color_gray}({color_green}!{color_gray}){color_green}"
   bad: "{color_gray}({color_red}!{color_gray}){color_red}"
   neutral: "{color_gray}({color_neutral}!{color_gray}){color_neutral}"
-  info: "{color_gray}&l»{color_accent}"
+  info: "{color_gray}<bold>Â»{color_accent}"
 # The default message sent when someone moves before the teleportation timer.
 teleportation_cancelled: "{prefix_bad} Teleportation cancelled because you moved!"
 # {permission} will be replaced with the permission node the player needs.
-no_permission: "{prefix_bad} You do not have permission! &7({permission})"
+no_permission: "{prefix_bad} You do not have permission! {color_light_gray}({permission})"
 # Sent to console when they cant run the command they are trying to.
 no_console_command: "{prefix_bad} This command is not intended for console use. Please run as a player."
 # If a player provides a numerical argument, but it isn't a valid number. For example `/give oak_wood eleven`
@@ -37,10 +39,12 @@ invalid_number: "{prefix_bad} Invalid number! Using default if one exists."
 non_positive_number: "{prefix_bad} Invalid number! Must be positive!"
 # sent to a player if the target of their command is unable to be found.
 target_not_found: "{prefix_bad} No player found matching {color_name}{target}."
+# The header of the usage message when a command is used wrong.
+command_invalid_usage: "<aqua><bold>ModuCore {color_light_gray}- {color_red}Invalid Usage"
 # Use this to set the chat format. ModuCore is focused more on big picture things, so if you are looking for a much
 # Bigger chat plugin with more support for different formats, channels, etc, I suggest you disable the chat module and check out another
 # Chat based plugin
-chat_format: "%luckperms_prefix% {color_name}%moducore_displayname% &8&l»&f "
+chat_format: "<hover:show_text:'{prefix_neutral} Rank: %luckperms_primary_group_name%<br>{prefix_neutral} Name: %moducore_displayname%<br>{prefix_neutral} Balance: %moducore_balance_formatted%'>%luckperms_prefix% {color_name}%moducore_displayname% {color_gray}<bold>Â»</hover><reset> "
 # The message that will be sent when players join the server.
 join_message: "{prefix_good} {color_name}%moducore_displayname% {color_green}has logged in!"
 # The message that will be sent when players leave the server.
@@ -107,8 +111,8 @@ teleport:
     request_cancelled: "{prefix_good} Successfully cancelled your request to {color_name}%moducore_displayname%."
     request_denied: "{prefix_bad} Your teleport request to %moducore_displayname% has been denied."
     request_denied_target: "{prefix_good} Successfully denied %moducore_displayname%'s request!"
-    request_sent: "{prefix_good} Sent a teleport request to {color_name}%moducore_displayname%. {color_green}Type [{color_accent}/tpcancel](hover: {color_green}Click to Cancel|suggest: /tpcancel) {color_green}to cancel!"
-    request_received: "{prefix_good} {color_name}%moducore_displayname% {color_green}is requesting to teleport to you. Type [{color_accent}/tpaccept](hover: {color_green}Click to Accept|suggest: /tpaccept) {color_green}to accept or [{color_accent}/tpdeny](hover: {color_red}Click to Deny|suggest: /tpdeny) {color_green}to deny."
+    request_sent: "<hover:show_text:'{color_green}Click to Cancel'><click:suggest_command:/tpcancel>{prefix_good}Sent a teleport request to {color_name}%moducore_displayname%. {color_green}Type {color_accent}/tpcancel {color_green}or click here to cancel!"
+    request_received: "{prefix_good} {color_name}%moducore_displayname% {color_green}is requesting to teleport to you.Type (or click)<click:suggest_command:/tpaccept>{color_accent}/tpaccept</click> {color_green}to accept or<click:suggest_command:/tpdeny>{color_accent}/tpdeny</click> {color_green}to deny."
 warp:
   not_found: "{prefix_good} Warp not found with name {color_accent}{name}."
   set: "{prefix_good} Set warp {color_accent}{name}."
@@ -116,6 +120,17 @@ warp:
   teleporting: "{prefix_good} Teleporting to {color_accent}{name} {color_green}in {color_accent}{cooldown} seconds."
   teleported: "{prefix_good} Teleported to {color_accent}{name}."
   teleported_target: "{prefix_good} Teleported {color_name}%moducore_displayname% {color_green} to {color_accent}{name}."
+chatcolor:
+  success: "{prefix_good} Successfully set your chat color to {color}this!"
+  removed: "{prefix_good} Successfully removed your chatcolor!"
+  custom_prompt: "{prefix_neutral} Your next message will be your chatcolor..."
+chatping:
+  self:
+    enabled: "{prefix_neutral} Set your chat pings to {color_green}enabled."
+    disabled: "{prefix_neutral} Set your chat pings to {color_red}disabled."
+  target:
+    enabled: "{prefix_neutral} Set %moducore_displayname%'s chat pings to {color_green}enabled."
+    disabled: "{prefix_neutral} Set %moducore_displayname%'s chat pings to {color_red}disabled."
 clear:
   success: "{prefix_good} Your inventory has been cleared."
   success_target: "{prefix_good} You have cleared {color_name}%moducore_displayname%'s {color_green}inventory."
@@ -131,23 +146,26 @@ give:
   material_not_found: "{prefix_bad} No material found matching {color_accent}{material}."
   success: "{prefix_good} You have been given {color_accent}x{amount} {material}."
   success_target: "{prefix_good} You have given {color_name}%moducore_displayname% {color_accent}x{amount} {material}."
+hat:
+  remove_helmet: "{prefix_bad} Please remove your helmet before setting your hat!"
+  success: "{prefix_good} Successfully set your hat to this item!"
 heal:
   success: "{prefix_good} You have been healed!"
   success_target: "{prefix_good} You have healed {color_name}%moducore_displayname%."
 help:
-  header: "{color_accent}&lModuCore - Help Menu {color_gray}(Filter: {filter})"
+  header: "{color_accent}<bold>ModuCore - Help Menu {color_gray}(Filter: {filter})"
   invalid_page: "{prefix_bad} Invalid Page!"
   not_found: "{prefix_bad} No command found matching {color_accent}{name}. {color_red}Try {color_accent}/help {color_red} for a list of commands!"
-  command_usage: "{prefix_neutral} {usage}"
-  command_description: "{prefix_info} {description}"
+  # {description} is replaced with the format from below
+  command_usage: "<hover:show_text:'{color_neutral}{description}'>{prefix_neutral} {usage}"
 hologram:
   # Sent when you teleport a hologram to your location.
   tphere: "{prefix_good} Teleported the hologram to your location!"
   info:
     # Sent to the player when they request the hologram info
-    header: "[{prefix_neutral} Hologram Info:](hover: {color_accent}Name: {name}\n{color_accent}Pages: {pages})"
-    page_title_format: "[{prefix_neutral} Page {index}:](hover: {color_accent}Lines: {lines})"
-    line_format: "[&3({index})&r - {line}](suggest: /holo setline {name} {index} {line})"
+    header: "<hover:show_text:'{color_accent}Name: {name}<br>{color_accent}Pages: {pages}'>Hologram Info:"
+    page_title_format: "<hover:show_text:'{color_accent}Lines: {lines}'>Page {index}:"
+    line_format: "<click:suggest_command:/holo setline {name} {index} {line}>{color_accent}({index}) {color_gray}- {line}"
   # Sent when the hologram name you specify is unable to be found.
   not_found: "{prefix_bad} No hologram found with name {color_accent}{name}."
   create:
@@ -170,8 +188,8 @@ hologram:
     switch_success: "{prefix_good} Successfully switched pages for you or your target."
     mod_success: "{prefix_good} Successfully modified the pages of this hologram!"
 home:
-  not_found: "{prefix_bad} No home found by the name {color_accent}{name}. &7(Names are case-sensitive.)"
-  teleporting: "{prefix_good} Teleporting to your home &7({name}) {color_green}in {color_accent}{cooldown} seconds..."
+  not_found: "{prefix_bad} No home found by the name {color_accent}{name}. {color_gray}(Names are case-sensitive.)"
+  teleporting: "{prefix_good} Teleporting to your home {color_gray}({name}) {color_green}in {color_accent}{cooldown} seconds..."
   set_success: "{prefix_good} Successfully set a home named {color_accent}{name}! {color_green}If this was a mistake type {color_accent}undo {color_green}in chat in the next {color_accent}{time}s {color_green}to cancel it!"
   set_failure: "{prefix_bad} You already have too many homes."
   homes: "{prefix_neutral} {color_name}%moducore_displayname%'s {color_neutral}Homes: {homes}"
@@ -211,10 +229,30 @@ nickname:
 unnick:
   success: "{prefix_good} Your nickname was removed."
   success_target: "{prefix_good} Sucessfully removed {color_name}%moducore_displayname%'s {color_green}nickname!"
+pms:
+  reply:
+    # Sent when you have no one to reply to
+    not_found: "{prefix_bad} You do not have any messages to reply to!"
+    # When the person you are replying to has gone offline
+    offline: "{prefix_bad} This player is no longer online!"
+  format:
+    received: "<click:suggest_command:/msg %moducore_plain_displayname%>{color_gray}({color_neutral}%moducore_displayname% {color_gray}-> {color_neutral}you{color_gray}) {color_white}{message}"
+    sent: "<click:suggest_command:/msg %moducore_plain_displayname%>{color_gray}({color_neutral}you {color_gray}-> {color_neutral}%moducore_displayname%{color_gray}) {color_white}{message}"
+    socialspy: "{color_red}[SPY] {color_gray}({color_neutral}{sender} {color_gray}-> {color_neutral}{target}{color_gray}) {color_white}{message}"
+  socialspy:
+    enabled: "{prefix_good} Enabled Social Spy!"
+    disabled: "{prefix_bad} Disabled Social Spy!"
 sudo: "{prefix_good} Forcing {color_name}%moducore_displayname% {color_green}to run {color_accent}{command}."
 reload:
   success: "{prefix_good} Successfully reloaded ModuCore! All changes have taken effect."
+more:
+  success: "{prefix_good} Successfully stacked this to {color_accent}x{amount}!"
+near:
+  success: "{prefix_neutral} {color_name}%moducore_displayname% {color_neutral}is {color_accent}{distance} {color_neutral}blocks away."
+  failure: "{prefix_bad} No other players were found near you!"
 tps: "{prefix_neutral} Server TPS: {tps}"
+top:
+  success: "{prefix_good} Successfully teleported you to the highest block!"
 time:
   success: "{prefix_good} Successfully set the time to {color_accent}{time}."
 weather:
@@ -225,4 +263,11 @@ ptime:
 pweather:
   reset: "{prefix_good} Successfully reset your weather to the server's weather!"
   success: "{prefix_good} Successfully set your weather to {color_accent}{weather}."
+discord:
+  # Discord Invite command message.
+  # NOTE: Many discord messages are in a separate lang file inside the discord folder.
+  invite: "{prefix_neutral} Discord Invite Link: {color_accent}{link}"
+  # Discord Link Code Message.
+  # NOTE: Many discord messages are in a separate lang file inside the discord folder.
+  link_code: "{prefix_neutral} Join the discord server at {color_accent}{link}{color_neutral}, then run {color_accent}/link {code}{color_neutral}. {color_red}Do NOT share this code!"
 ```

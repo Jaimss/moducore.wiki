@@ -8,13 +8,14 @@
   - **[MiniMessage](https://github.com/Jaimss/moducore/wiki/MiniMessage)**
   - **[Errors](https://github.com/Jaimss/moducore/wiki/Errors)**
   - **Plugin Files**
-    - **[`kits.yml`](https://github.com/Jaimss/moducore/wiki/Kits-File)**
     - **[`config.yml`](https://github.com/Jaimss/moducore/wiki/Configuration-File)**
-    - **[`lang.yml`](https://github.com/Jaimss/moducore/wiki/Language-File)**
+    - **[`guis.yml`](https://github.com/Jaimss/moducore/wiki/GUIs-File)**
+    - **[`kits.yml`](https://github.com/Jaimss/moducore/wiki/Kits-File)**
     - **[`modules.yml`](https://github.com/Jaimss/moducore/wiki/Modules-File)**
     - **[`placeholders.yml`](https://github.com/Jaimss/moducore/wiki/Placeholders-File)**
     - **[`sign_commands.yml`](https://github.com/Jaimss/moducore/wiki/Sign-Commands-File)**
     - **[`warps.yml`](https://github.com/Jaimss/moducore/wiki/Warps-File)**
+    - **[`lang.yml`](https://github.com/Jaimss/moducore/wiki/Language-File)**
   - **[Version Support](https://github.com/Jaimss/moducore/wiki/Version-Support)**
 - **[Developer API](https://github.com/Jaimss/moducore/wiki/Developer-API)**
   - **[Including ModuCore API](https://github.com/Jaimss/moducore/wiki/Including-ModuCore-API)**

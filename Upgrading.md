@@ -2,6 +2,7 @@ Page Updated `v0.8.0`
 
 ## Upgrading from v0.7.x to v0.8.x+
 ***BREAKING CHANGES***
+
 Moving from Markdown message formats to MiniMessage formats will cause some slight issues in your language file.
 
 ### Required
